@@ -124,6 +124,18 @@ code{background:transparent;padding:0;border-radius:0;font:inherit;}
 .slow{background:#fff0f6;color:#9e1068;border-color:#ffadd2;}
 .risk{background:#fffbe6;color:#ad8b00;border-color:#ffe58f;}
 .pick{background:#e8f0fe;color:#174ea6;border-color:#aecbfa;}
+.wx-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;border:1px solid var(--line);border-radius:6px;}
+.wx-grid{border-collapse:collapse;min-width:0;width:100%;font-size:12px;table-layout:fixed;}
+.wx-grid th,.wx-grid td{border:1px solid var(--line);padding:4px 3px;text-align:center;vertical-align:middle;white-space:nowrap;line-height:1.35;}
+.wx-grid th{background:#eef1f6;font-weight:600;font-size:11px;}
+.wx-grid th:first-child,.wx-grid td:first-child{position:sticky;left:0;z-index:2;background:#fbfbfa;text-align:left;white-space:normal;padding-left:7px;box-shadow:1px 0 0 var(--line);}
+.wx-grid th:first-child{background:#eef1f6;z-index:3;}
+.wx-grid col.trip{background:#eaf0f8;}
+.wx-grid .t{font-weight:700;}
+.wx-grid .p{font-size:11px;color:#64748b;}
+.wx-grid .p.wet{color:#a8071a;font-weight:700;}
+.wx-grid .t.hot{color:#ad6800;}
+@media(max-width:760px){.wx-grid{font-size:11px;}.wx-grid th,.wx-grid td{padding:3px 2px;}}
 .day-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0 16px;}
 .day-map-card{margin:0;border:1px solid var(--line);border-radius:6px;background:#fbfbfa;overflow:hidden;font-size:13px;}
 .day-map-card.wide{grid-column:1/-1;}
@@ -251,18 +263,19 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <a class="nav-sub" href="#food-saigon">胡志明</a>
 <a class="nav-sub" href="#must-eat">必吃单品清单</a>
 <a class="nav-section" href="#hotels">7. 住</a>
-<a class="nav-section" href="#weather">8. 天气（实际预报）</a>
-<a class="nav-sub" href="#weather-daily">8.1 逐日预报</a>
-<a class="nav-sub" href="#weather-spread">8.2 模式分歧有多大</a>
-<a class="nav-sub" href="#weather-nhatrang">8.3 重新评估芽庄</a>
-<a class="nav-sub" href="#weather-plan">8.4 避开坏天气的三个杠杆</a>
-<a class="nav-sub" href="#weather-pack">8.5 带什么</a>
+<a class="nav-section" href="#weather">8. 天气（13 地 × 11 天全表）</a>
+<a class="nav-sub" href="#weather-grid">8.1 全表</a>
+<a class="nav-sub" href="#weather-detail">8.2 行程四地逐日明细</a>
+<a class="nav-sub" href="#weather-rank">8.3 哪里好 / 哪里差</a>
+<a class="nav-sub" href="#weather-fix">8.4 上一版哪里说错了</a>
+<a class="nav-sub" href="#weather-plan">8.5 要不要改行程</a>
+<a class="nav-sub" href="#weather-pack">8.6 带什么</a>
 <a class="nav-section" href="#practical">9. 钱、网、车、安全</a>
 <a class="nav-section" href="#checklist">10. 出发前清单</a>
 <a class="nav-section" href="#archive">11. 归档与资料来源</a>
 </nav><div class="nav-backdrop" aria-hidden="true"></div><button class="nav-toggle" type="button" aria-controls="doc-nav" aria-expanded="false"><span aria-hidden="true">☰</span>目录</button><a class="back-to-top" href="#top" aria-label="回到顶部" title="回到顶部">↑</a><div class="wrap">
 <h1 id="top">2026-12 越南 · 你和爸妈三个人</h1>
-<p>建站：2026-12-07 · 更新：2026-12-08 · <strong>第二版</strong>（<strong>天气全部换成实际数值预报，不再用历史平均</strong>；下龙湾从「要赌」改成「可以订」，胡志明 D5 按高温重排）<br>
+<p>建站：2026-12-07 · 更新：2026-12-08 · <strong>第三版</strong>（天气换成 <strong>timeanddate / weather.com 两个消费级预报源的逐日全表</strong>，不再用历史平均、也不再用生模式集合。<strong>第二版关于河内和下龙湾的说法被这一版改正了</strong>，见 <a href="#weather-fix">8.4</a>）<br>
 当前状态：<strong>什么都还没订，三个人都是中国护照、都还没有越南签证。</strong>价格、班次是 <strong>2026-12-07 的查询快照</strong>；<strong>天气是 2026-12-08 拉的预报</strong>，见<a href="#weather">第 8 节</a>。</p>
 
 <div class="note-box"><p><strong>先说最要紧的一句：这趟的关键路径是签证，不是机票。</strong></p>
@@ -279,9 +292,9 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <li><strong>路线结论</strong>：<strong>河内进、胡志明出（开口程）</strong>，中间飞一段内陆。<strong>不是往返同一个城市</strong>——理由很硬：北京直飞胡志明的两班都是<strong>半夜落地</strong>（国航 01:10、越捷 03:05），而北京直飞河内有一班<strong>国航上午 08:55 → 中午 11:55</strong>；回程反过来，胡志明有一班<strong>越捷下午 16:00 → 当晚 22:00 到大兴</strong>，河内的白天班反而贵。这样两头都是白天，还比任何一种纯往返都便宜。见<a href="#route">1.1</a>。</li>
 <li><strong>日期建议</strong>：<strong>12/15（二）→ 12/21（一），7 天 6 晚</strong>。见<a href="#dates">1.2</a>。</li>
 <li><strong>城市</strong>：<strong>河内 2 天 + 下龙湾过夜游船 1 晚 + 胡志明 3 天（含湄公河三角洲一日）</strong>。按你说的优先级，胡志明拿到了最大的整块时间，而且放在后半程——越往后越暖和。</li>
-<li><strong>芽庄仍然建议去掉，但理由换成了实际预报。</strong>越南气象局说厄尔尼诺让庆和省这个 12 月<strong>比常年少雨 50–100 mm</strong>，所以我上一版那个「历史上最多雨」的理由不作数了；<strong>但这一周的集合预报里它仍然是最湿的一个</strong>——12/14–12/21 <strong>每一天</strong>的「雨&gt;5mm 概率」都在 <strong>37%–76%</strong>，而同期胡志明是 <strong>0–2%</strong>。见 <a href="#weather-nhatrang">8.3</a>。</li>
-<li><strong>下龙湾去，而且第二版把它从「要赌」改成了「可以订」</strong>：12/17–12/18 的实际预报是<strong>能见度 22–24 km、浪高 0.3–0.6 m、51 个集合成员里 0 个出现 ≥40 km/h 的风</strong>——我上一版担心的雾和停航都没出现。<strong>宁平（「陆上下龙」）降级为备选</strong>，12/12–12/13 复查时再决定要不要切。</li>
-<li><span class="tag pick">第二版重写</span><strong>天气全部换成了实际预报，结论和历史平均相反。</strong>今年是<strong>很强的厄尔尼诺</strong>（11 月末 Niño 3.4 距平 <strong>+2.4°C</strong>），越南气象局的 12 月展望说<strong>北部气温高于常年 2–3°C、冷空气偏弱</strong>——所以<strong>河内不用带厚衣服</strong>（预报 22–27°C、体感最高 32°C）。<strong>真正的问题变成了南方的热：胡志明 33–34°C、体感 38–39°C、UV 7.5，但几乎零降雨。</strong>见<a href="#weather">第 8 节</a>。</li>
+<li><strong>芽庄仍然建议去掉，但它没我前两版说的那么糟。</strong>这一周它平均降水概率 40%、7 天里只有 2 天阴，晴天数其实比河内多；<strong>但 7 天总降水 26 mm，在南方几个点里排最后</strong>（胡志明 1.3 mm、美奈 0 mm、富国岛 2.3 mm）。<strong>所以不是「芽庄差」，是「同在南方它只排第三」。</strong>见 <a href="#weather-rank">8.3</a>。</li>
+<li><strong>下龙湾照去，但要调预期</strong>：12/17–12/18 的预报是<strong>天天阴、17/12°C、海上体感 13–15°C，降水概率 45% 和 67%</strong>——<strong>雨量很小（两天合计约 3.6 mm），不会毁行程，但基本看不到蓝天</strong>。而且<strong>主要景点（惊讶洞、提顶岛）正好排在较好的 12/17 下午</strong>。宁平仍是备选。</li>
+<li><span class="tag mustgo">第三版改正</span><strong>天气：这趟要带两套衣服，温差 20°C。</strong>北边<strong>河内 / 下龙 17/12°C、7 天里 6 天阴、毛毛雨不断</strong>（<strong>我上一版说「22–27°C、不用带厚衣服」是错的</strong>，weather.com 和 timeanddate 两个源都说 15–17°C）；南边<strong>胡志明 34–36°C、体感 34–41°C，但 7 天总降水只有 1.3 mm</strong>。<strong>最糟的是中部：会安岘港 96 mm、顺化 105 mm——幸好本来就没排。</strong>13 个地点 × 11 天的全表在<a href="#weather">第 8 节</a>。</li>
 <li><strong>钱</strong>：机票三人约 <strong>¥7,800</strong>，签证三人约 <strong>¥500</strong>，住宿 6 晚三人约 <strong>¥3,000–6,000</strong>。越南物价很低——<strong>一碗河粉 ¥10–15，一杯咖啡 ¥6–10</strong>。整趟三人 <strong>¥18,000–25,000</strong> 能走得挺舒服，见 <a href="#budget">1.4</a>。</li>
 <li><strong>还缺的</strong>：餐厅的 Google 评分和评价数还没逐家拉，所以<a href="#food">第 6 节</a>现在是「候选清单」不是「排好序的榜」；游船公司也还没逐家比价。这两项下一轮补。</li>
 </ul></div>
@@ -294,8 +307,8 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <tbody>
 <tr><td>1</td><td><strong>今天就交三份电子签</strong></td><td><span class="tag mustgo">今天</span>去 <a href="https://evisa.gov.vn/">evisa.gov.vn</a>（唯一官方渠道），一人一份，<strong>单次入境 25 美元 ≈ ¥167</strong>。材料只有四样：护照资料页照片、白底证件照、入境日期/口岸、在越南<strong>第一晚</strong>的住址。完整清单见 <a href="#visa-docs">2.2</a>。<strong>入境口岸填「Noi Bai Airport Border Gate」（河内内排）</strong>。</td><td>官方 3 个工作日。今天（12/8 周二）交，最快 12/11 出。<strong>这是整趟唯一要排队等审批的环节，其余都能当天搞定。</strong>先交签证，不耽误后面改主意——官方允许提前最多 1 年申请。</td></tr>
 <tr><td>2</td><td><strong>明天定机票</strong></td><td><strong>两张单程</strong>：去程 <strong>国航 CA 北京首都 T3 08:55 → 河内内排 11:55</strong>（¥1,117/人），回程 <strong>越捷 胡志明新山一 16:00 → 北京大兴 22:00</strong>（¥1,026/人）。内陆 <strong>河内 → 胡志明</strong> 12/18 晚上那班 ¥420–500/人。全表见 <a href="#flight-direct">3.1</a>。</td><td>12/15 这天国航那班白天机现在 ¥1,117，<strong>12/16 同一班已经涨到 ¥2,002、12/17 涨到 ¥4,800</strong>——这不是涨价，是在卖空。<strong>越早定越好，而且这一班定下来，整个行程的形状就固定了。</strong></td></tr>
-<tr><td>3</td><td><strong>下龙湾：游船 or 宁平</strong></td><td><span class="tag pick">预报支持</span><strong>按下龙湾过夜游船订</strong>（2 天 1 晚，¥1,100–1,800/人，含接送和所有餐）。<strong>12/17–12/18 的实际预报很好</strong>：能见度 22–24 km、浪 0.3–0.6 m、中位气温 23–24°C、<strong>51 个集合成员没有一个出现 ≥40 km/h 的风</strong>。<strong>12/12–12/13 再复查一次</strong>；只有当能见度预报掉到 5 km 以下或出现 ≥40 km/h 的风，才切<strong>宁平一日游</strong>。</td><td>游船旺季会满，<strong>要订就得提前</strong>；但订之前先确认<strong>能不能免费改期或退</strong>——12 月下龙湾偶尔会因为海况停航，没有弹性条款的别订。详见 <a href="#city-halong">4.2</a>。</td></tr>
-<tr><td><span class="tag pick">✓</span></td><td><del>要不要去芽庄</del></td><td><strong>建议：不去。</strong><span class="tag pick">第二版换了理由</span>不是「历史上 12 月多雨」（厄尔尼诺今年反而让它少雨 50–100 mm），而是<strong>这一周的集合预报里它每天都有 37–76% 的概率下超过 5 mm 的雨</strong>，而替代它的<strong>湄公河三角洲只有 10%</strong>。见 <a href="#weather-nhatrang">8.3</a>。</td><td>这件事一定，7 天就只剩「北 3.5 + 南 3.5」这一种排法了，<a href="#itinerary">第 5 节</a>就是它。</td></tr>
+<tr><td>3</td><td><strong>下龙湾：游船 or 宁平</strong></td><td><strong>按下龙湾过夜游船订</strong>（2 天 1 晚，¥1,100–1,800/人，含接送和所有餐）。<strong>12/17–12/18 的预报是阴天、17/12°C、降水概率 45% 和 67%，但两天合计只有约 3.6 mm</strong>——<strong>这种天气游船照开</strong>（停航看的是风，不是阴天），只是见不到蓝天。<strong>12/12–12/13 复查一次</strong>，真出现大风再切<strong>宁平一日游</strong>。</td><td>游船旺季会满，<strong>要订就得提前</strong>；但订之前先确认<strong>能不能免费改期或退</strong>——12 月下龙湾偶尔会因为海况停航，没有弹性条款的别订。详见 <a href="#city-halong">4.2</a>。</td></tr>
+<tr><td><span class="tag pick">✓</span></td><td><del>要不要去芽庄</del></td><td><strong>建议：不去。</strong><span class="tag pick">第三版再修正</span>它没我上一版说的那么糟（平均降水概率 40%、只有 2 天阴），<strong>但 7 天总降水 26 mm，是南方几个点里最多的</strong>，而胡志明只有 1.3 mm。<strong>换句话说：就算要加一个南方海边，也轮不到芽庄</strong>（美奈 0 mm、富国岛 2.3 mm 都更好）。见 <a href="#weather-rank">8.3</a>。</td><td>这件事一定，7 天就只剩「北 3.5 + 南 3.5」这一种排法了，<a href="#itinerary">第 5 节</a>就是它。</td></tr>
 <tr><td><span class="tag pick">✓</span></td><td><del>会安 / 岘港要不要加</del></td><td><strong>建议：不加。</strong>两个理由：① 越南中部 <strong>10–12 月是雨季</strong>，会安还会内涝；② 加进来就要多一段内陆飞行 + 多一次搬家，7 天塞不下。<strong>会安值得单独一趟，配 3–5 月去。</strong></td><td>不再占着这个问题。如果以后能多出 3 天，第一个该加的就是<strong>岘港 + 会安</strong>，第二个是<strong>富国岛</strong>。</td></tr>
 </tbody></table></div>
 
@@ -342,13 +355,13 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <colgroup><col style="width:11%"><col style="width:14%"><col style="width:39%"><col style="width:18%"><col style="width:18%"></colgroup>
 <thead><tr><th>日期</th><th>城市 / 区域</th><th>当天会去 / 做什么</th><th>天气 / 穿搭</th><th>晚上住哪里</th></tr></thead>
 <tbody>
-<tr><td><strong>D1</strong><br>12/15 二</td><td>北京 → 河内</td><td>08:55 起飞、11:55 落地。下午<strong>还剑湖 + 玉山祠</strong>，17:00 <strong>水上木偶戏</strong>，傍晚<strong>老城 36 行街</strong>，晚上 <strong>Tạ Hiện 啤酒街</strong>吃烤肉米线。</td><td><strong>22–25°C</strong>，体感 27°C，阴天<br><span class="muted small">短袖 + 薄外套</span></td><td>河内 · 老城区</td></tr>
-<tr><td><strong>D2</strong><br>12/16 三</td><td>河内（整天）</td><td><strong>胡志明陵 + 巴亭广场 + 独柱寺</strong>（早上，陵 11:00 就关）→ <strong>升龙皇城</strong>（世界遗产）→ <strong>文庙国子监</strong> → <strong>西湖 + 镇国寺</strong> → 傍晚<strong>火车街</strong>。</td><td><strong>24°C</strong>，<strong>体感 32°C</strong><br><span class="muted small">短袖，走 8 公里</span></td><td>河内 · 老城区</td></tr>
-<tr><td><strong>D3</strong><br>12/17 四</td><td>河内 → 下龙湾</td><td>08:00 上车，2.5 小时高速到下龙。12:00 <strong>上船</strong>，下午<strong>惊讶洞 + 提顶岛</strong>，傍晚甲板日落，<strong>船上过夜</strong>。</td><td><strong>23°C</strong>，能见度 24 km<br><span class="muted small">防风外套，无雾</span></td><td><strong>下龙湾 · 船上</strong></td></tr>
-<tr><td><strong>D4</strong><br>12/18 五</td><td>下龙 → 河内 → 胡志明</td><td>早上<strong>鲁昂洞划船</strong>，11:30 下船，15:00 回河内。下午买手信，17:30 去机场，<strong>20:15/20:50 飞胡志明</strong>，23:00 前后到酒店。</td><td>下龙 24°C → 胡志明 25°C<br><span class="muted small">下飞机换短袖</span></td><td>胡志明 · 第一郡</td></tr>
-<tr><td><strong>D5</strong><br>12/19 六</td><td>胡志明（整天）</td><td><strong>战争遗迹博物馆</strong>（早上人少）→ <strong>统一宫</strong> → <strong>中央邮局 + 红教堂 + 书街</strong> → <strong>滨城市场 + 阮惠步行街</strong> → <strong>堤岸华人区</strong> → 晚上 <strong>Landmark 81</strong> 看西贡河夜景。</td><td><strong>33°C，体感 38°C</strong><br><span class="muted small">UV 6.8，雨概率 2%<br><strong>正午躲室内</strong></span></td><td>胡志明 · 第一郡</td></tr>
-<tr><td><strong>D6</strong><br>12/20 日</td><td>湄公河三角洲</td><td><strong>美拖 + 槟椥一日游</strong>：湄公河游船、椰林水道手摇船、椰子糖作坊、南部才子弹唱、象耳鱼午餐。16:30 回城。</td><td><strong>33°C，体感 38°C</strong><br><span class="muted small"><strong>UV 7.6，全程最强</strong></span></td><td>胡志明 · 第一郡</td></tr>
-<tr><td><strong>D7</strong><br>12/21 一</td><td>胡志明 → 北京</td><td>上午咖啡 + <strong>新定市场买手信</strong>（咖啡豆、腰果、胡椒、椰子糖）。13:00 去机场，<strong>16:00 起飞，22:00 到大兴</strong>。</td><td><strong>33°C，体感 38°C</strong><br><span class="muted small">11 点后进室内</span></td><td>—</td></tr>
+<tr><td><strong>D1</strong><br>12/15 二</td><td>北京 → 河内</td><td>08:55 起飞、11:55 落地。下午<strong>还剑湖 + 玉山祠</strong>，17:00 <strong>水上木偶戏</strong>，傍晚<strong>老城 36 行街</strong>，晚上 <strong>Tạ Hiện 啤酒街</strong>吃烤肉米线。</td><td><strong>16/14°C</strong>，阴<br><span class="muted small">长袖 + 真外套</span></td><td>河内 · 老城区</td></tr>
+<tr><td><strong>D2</strong><br>12/16 三</td><td>河内（整天）</td><td><strong>胡志明陵 + 巴亭广场 + 独柱寺</strong>（早上，陵 11:00 就关）→ <strong>升龙皇城</strong>（世界遗产）→ <strong>文庙国子监</strong> → <strong>西湖 + 镇国寺</strong> → 傍晚<strong>火车街</strong>。</td><td><strong>16/13°C</strong>，阴<br><span class="muted small">走 8 公里，带折伞</span></td><td>河内 · 老城区</td></tr>
+<tr><td><strong>D3</strong><br>12/17 四</td><td>河内 → 下龙湾</td><td>08:00 上车，2.5 小时高速到下龙。12:00 <strong>上船</strong>，下午<strong>惊讶洞 + 提顶岛</strong>，傍晚甲板日落，<strong>船上过夜</strong>。</td><td><strong>17/12°C</strong>，阴，45%<br><span class="muted small">海上体感 14°C</span></td><td><strong>下龙湾 · 船上</strong></td></tr>
+<tr><td><strong>D4</strong><br>12/18 五</td><td>下龙 → 河内 → 胡志明</td><td>早上<strong>鲁昂洞划船</strong>，11:30 下船，15:00 回河内。下午买手信，17:30 去机场，<strong>20:15/20:50 飞胡志明</strong>，23:00 前后到酒店。</td><td>下龙 17°C，67% → 胡志明 26°C<br><span class="muted small">下飞机换短袖</span></td><td>胡志明 · 第一郡</td></tr>
+<tr><td><strong>D5</strong><br>12/19 六</td><td>胡志明（整天）</td><td><strong>战争遗迹博物馆</strong>（早上人少）→ <strong>统一宫</strong> → <strong>中央邮局 + 红教堂 + 书街</strong> → <strong>滨城市场 + 阮惠步行街</strong> → <strong>堤岸华人区</strong> → 晚上 <strong>Landmark 81</strong> 看西贡河夜景。</td><td><strong>34/26°C，体感 34°C</strong><br><span class="muted small">雨概率 6%<br><strong>正午躲室内</strong></span></td><td>胡志明 · 第一郡</td></tr>
+<tr><td><strong>D6</strong><br>12/20 日</td><td>湄公河三角洲</td><td><strong>美拖 + 槟椥一日游</strong>：湄公河游船、椰林水道手摇船、椰子糖作坊、南部才子弹唱、象耳鱼午餐。16:30 回城。</td><td><strong>34/26°C，体感 36°C</strong><br><span class="muted small">船上没遮挡，防晒</span></td><td>胡志明 · 第一郡</td></tr>
+<tr><td><strong>D7</strong><br>12/21 一</td><td>胡志明 → 北京</td><td>上午咖啡 + <strong>新定市场买手信</strong>（咖啡豆、腰果、胡椒、椰子糖）。13:00 去机场，<strong>16:00 起飞，22:00 到大兴</strong>。</td><td><strong>34/26°C，体感 36°C</strong><br><span class="muted small">11 点后进室内</span></td><td>—</td></tr>
 </tbody></table></div>
 
 <h3 id="budget">1.4 花多少钱（三个人，2026-12-07 估算）</h3>
@@ -518,11 +531,11 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <thead><tr><th>地方</th><th>图</th><th>结论</th><th>12 月天气</th><th>为什么</th><th>要花多少时间</th></tr></thead>
 <tbody>
 <tr><td><strong>胡志明市</strong><br><span class="muted small">西贡</span></td><td><img src="assets/photos/independence-palace.jpg" alt="统一宫" loading="lazy" title="统一宫 · 📷 Diego Delso · CC BY-SA 3.0 · Wikimedia Commons"></td><td><span class="tag mustgo">去<br>3 天</span></td><td><strong>最好的时候</strong><br>白天 31–32°C<br>夜 23–24°C<br>月雨 20–64 mm</td><td>你的第一优先，而且 12 月正是它最舒服的月份（旱季第二个月，几乎不下雨）。法式殖民建筑 + 战争史 + 全越南最好的街头小吃 + 一个真正的华人区（堤岸），<strong>三天刚好</strong>：一天市区、一天出城、半天买东西。</td><td><strong>3 晚</strong>（D4 夜–D7 早）<br>含湄公河一日</td></tr>
-<tr><td><strong>河内</strong></td><td><img src="assets/photos/hoan-kiem.jpg" alt="还剑湖" loading="lazy" title="还剑湖 · 玉山祠 · 📷 Atoorva · CC BY-SA 4.0 · Wikimedia Commons"></td><td><span class="tag mustgo">去<br>2 天</span></td><td><span class="tag pick">实际预报</span><strong>白天 22–27°C</strong><br><span class="muted small">p10–p90 = 18–30</span><br>夜 19–23°C<br>雨&gt;5mm 概率<br>每天 14–25%</td><td>千年古都，和胡志明完全是两种气质：慢、旧、密。老城 36 行街能走一下午，还剑湖是全城的客厅。<strong>12 月是河内最干爽的月份，适合走路</strong>，只是天常常是灰的、偶有细雨。</td><td><strong>2 晚</strong>（D1–D3 早）</td></tr>
-<tr><td><strong>下龙湾</strong></td><td><img src="assets/photos/halong-bay.jpg" alt="下龙湾" loading="lazy" title="下龙湾 · 📷 Thomas Hirsch / User:Ravn · CC BY-SA 3.0 · Wikimedia Commons"></td><td><span class="tag mustgo">去<br>预报好</span></td><td><span class="tag pick">实际预报</span><strong>12/17–12/18<br>23–24°C</strong><br><strong>能见度 22–24 km</strong><br>浪 0.3–0.6 m<br>大风概率 0%</td><td>世界遗产，1,600 多座石灰岩岛屿。<strong>第二版改了结论</strong>：上一版按历史平均担心雾和停航，<strong>但这两天的实际预报是晴好、无雾、海面平静</strong>，而且 <strong>12/18 湿度从 84% 掉到 74%，空气在变干</strong>——这是看石林最好的条件。12 月人还少、价格比夏天低。<strong>订能改期的仍然是便宜保险。</strong>详见 <a href="#city-halong">4.2</a>。</td><td><strong>2 天 1 晚</strong>（D3–D4）<br>船上过夜</td></tr>
+<tr><td><strong>河内</strong></td><td><img src="assets/photos/hoan-kiem.jpg" alt="还剑湖" loading="lazy" title="还剑湖 · 玉山祠 · 📷 Atoorva · CC BY-SA 4.0 · Wikimedia Commons"></td><td><span class="tag mustgo">去<br>2 天</span></td><td><span class="tag pick">实际预报</span><strong>17 / 12°C</strong><br>7 天里 <strong>6 天阴</strong><br>降水概率 40–67%<br><strong>但雨量很小</strong><br><span class="muted small">7 天共 9.7 mm</span></td><td>千年古都，和胡志明完全是两种气质：慢、旧、密。老城 36 行街能走一下午，还剑湖是全城的客厅。<strong>12 月是河内最干爽的月份，适合走路</strong>，只是天常常是灰的、偶有细雨。</td><td><strong>2 晚</strong>（D1–D3 早）</td></tr>
+<tr><td><strong>下龙湾</strong></td><td><img src="assets/photos/halong-bay.jpg" alt="下龙湾" loading="lazy" title="下龙湾 · 📷 Thomas Hirsch / User:Ravn · CC BY-SA 3.0 · Wikimedia Commons"></td><td><span class="tag mustgo">去<br>但会灰</span></td><td><span class="tag pick">实际预报</span><strong>17 / 12°C</strong><br>海上<strong>体感 13–15°C</strong><br>12/17 降水 45%<br>12/18 降水 67%<br><span class="muted small">两天共约 3.6 mm</span></td><td>世界遗产，1,600 多座石灰岩岛屿。<strong>第三版把第二版的乐观改回来了</strong>：这两天是<strong>阴天 + 偶尔飘雨 + 凉</strong>，不是我上一版说的晴好。<strong>但雨量很小，游船照开</strong>（停航看风不看云），而且<strong>主要景点排在较好的 12/17 下午</strong>。代价是<strong>拍不到蓝天版的下龙湾</strong>。详见 <a href="#city-halong">4.2</a>。</td><td><strong>2 天 1 晚</strong>（D3–D4）<br>船上过夜</td></tr>
 <tr><td><strong>宁平</strong><br><span class="muted small">陆上下龙</span></td><td><img src="assets/photos/trang-an.jpg" alt="宁平 长安" loading="lazy" title="宁平 · 长安 · 📷 Jakub Hałun · CC BY 4.0 · Wikimedia Commons"><img src="assets/photos/tam-coc.jpg" alt="宁平 · 三谷" loading="lazy" title="宁平 · 三谷 · 📷 Franzfoto · CC BY-SA 3.0 · Wikimedia Commons"></td><td><span class="tag opt">备选</span></td><td>同河内<br><strong>不受海雾 / 停航影响</strong></td><td>和下龙湾一样的喀斯特地貌，但长在稻田和内河里——<strong>长安（Tràng An）是世界双遗产</strong>，小船穿一连串水洞；卧龙山（Hang Múa）爬 500 级台阶能俯瞰整片。<strong>这是下龙湾的天气保险</strong>，河内当天往返（单程 2–2.5 小时）。</td><td><strong>1 天</strong><br>河内往返</td></tr>
-<tr><td><strong>芽庄</strong></td><td><img src="assets/photos/nha-trang.jpg" alt="芽庄" loading="lazy" title="芽庄 · 📷 Ken Eckert · CC BY-SA 4.0 · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td><span class="tag pick">实际预报</span>29–30°C<br><strong>雨&gt;5mm 概率<br>每天 37–76%</strong><br><span class="muted small">中位 4.2–8.6 mm/天</span><br>12/20 后起风转雨</td><td><strong>第二版换了理由，结论没变。</strong>厄尔尼诺今年让庆和省 12 月<strong>比常年少雨 50–100 mm</strong>（越南气象局口径），所以「历史上最多雨」这条不作数了；<strong>但这一周的 51 成员集合里，它每天都有 37–76% 的概率下超过 5 mm，是四个候选里唯一天天有雨信号的</strong>，而且 GFS 把 12/20–12/22 的一次东北季风涌（24 mm 雨 + 阵风 50–60 km/h）打在它头上。<strong>完整比较见 <a href="#weather-nhatrang">8.3</a>。</strong>另外金兰机场那条团签免签（见 <a href="#visa-other">2.4</a>）也要求跟团，和自由行冲突。</td><td>—</td></tr>
-<tr><td><strong>会安<br>+ 岘港</strong></td><td><img src="assets/photos/hoi-an.jpg" alt="会安古镇" loading="lazy" title="会安古镇 · 📷 Steffen Schmitz (more photos) · CC BY-SA 4.0 · Wikimedia Commons"><img src="assets/photos/da-nang.jpg" alt="岘港 · 金桥" loading="lazy" title="岘港 · 金桥 · 📷 This Photo was taken by Supanut Arunoprayote. Feel free to use any of  · CC BY 4.0 · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td><span class="tag pick">实际预报</span><strong>这次查的所有<br>地方里最糟</strong><br>GFS 给岘港<br>12/18–12/22：<br><strong>20 / 3 / 22 / 11 / 66 mm</strong></td><td>会安是全越南最好看的古镇（灯笼、黄墙、日本桥），岘港有海滩和金桥——<strong>但这一周的预报是实打实的坏</strong>：GFS 在 12/18 之后给了连续的大雨，12/22 单日 66 mm，ECMWF 也在 7 mm 以上。而且加进来要再多一段内陆飞行、再搬一次家，7 天塞不下。<strong>留到 3–5 月单独一趟，配顺化一起。</strong></td><td>—</td></tr>
+<tr><td><strong>芽庄</strong></td><td><img src="assets/photos/nha-trang.jpg" alt="芽庄" loading="lazy" title="芽庄 · 📷 Ken Eckert · CC BY-SA 4.0 · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td><span class="tag pick">实际预报</span>29 / 22°C<br>平均降水概率 40%<br><strong>7 天共 26 mm</strong><br><span class="muted small">南方几个点里最多</span><br>12/21–22 两天 67%</td><td><strong>第三版再修正一次：它没我前两版说的那么糟。</strong>7 天里只有 2 天阴、只有 1 天降水概率 ≥60%，论晴天数其实比河内多。<strong>但总雨量 26 mm 是南方几个点里最多的</strong>（胡志明 1.3 mm、美奈 0 mm、富国岛 2.3 mm）。<strong>所以结论还是不加——不是因为芽庄差，是因为同样在南方，它排第三。</strong>见 <a href="#weather-rank">8.3</a>。另外金兰机场那条团签免签（见 <a href="#visa-other">2.4</a>）也要求跟团，和自由行冲突。</td><td>—</td></tr>
+<tr><td><strong>会安<br>+ 岘港</strong></td><td><img src="assets/photos/hoi-an.jpg" alt="会安古镇" loading="lazy" title="会安古镇 · 📷 Steffen Schmitz (more photos) · CC BY-SA 4.0 · Wikimedia Commons"><img src="assets/photos/da-nang.jpg" alt="岘港 · 金桥" loading="lazy" title="岘港 · 金桥 · 📷 This Photo was taken by Supanut Arunoprayote. Feel free to use any of  · CC BY 4.0 · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td><span class="tag risk">全表倒数第二</span><strong>7 天共 96 mm</strong><br>平均降水概率 <strong>71%</strong><br>7 天里 <strong>6 天 ≥60%</strong><br><span class="muted small">12/18：93% / 32 mm<br>12/22 原文「Tons of rain」</span></td><td>会安是全越南最好看的古镇（灯笼、黄墙、日本桥），岘港有海滩和金桥——<strong>但这一周是实打实的坏天气，两个预报源都这么说</strong>。顺化更糟（105 mm、12/17–12/18 连着两天 93% Heavy rain）。而且加进来要再多一段内陆飞行、再搬一次家，7 天塞不下。<strong>留到 3–5 月单独一趟。</strong></td><td>—</td></tr>
 <tr><td><strong>富国岛</strong></td><td><img src="assets/photos/phu-quoc.jpg" alt="富国岛" loading="lazy" title="富国岛 · 📷 [//commons.wikimedia.org/wiki/User:Trantuonglam Trantuonglam] · CC BY-SA 4.0 · Wikimedia Commons"></td><td><span class="tag risk">这趟不去</span></td><td><strong>一年里最好</strong><br>干季 11–3 月</td><td>天气是全越南 12 月最好的，而且<strong>中国护照直飞往返可以免签 30 天</strong>（见 <a href="#visa-other">2.4</a>）。但它是「躺平型」目的地，和这趟「看城市 + 看历史」的主题不是一回事；从胡志明再飞 1 小时，7 天装不下。</td><td>—<br><span class="muted small">下次单独去</span></td></tr>
 <tr><td><strong>大叻</strong></td><td><img src="assets/photos/da-lat.jpg" alt="大叻" loading="lazy" title="大叻 · 📷 Diane Selwyn (talk) · Public domain · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td>干季，15–24°C<br>凉爽舒服</td><td>高原避暑城，松林、法式别墅、咖啡园，天气其实很好。<strong>但从胡志明过去要 6–7 小时大巴或一段飞机</strong>，而且它的卖点（凉快）在 12 月的越南不稀缺。</td><td>—</td></tr>
 <tr><td><strong>美奈</strong></td><td><img src="assets/photos/mui-ne.jpg" alt="美奈沙丘" loading="lazy" title="美奈沙丘 · 📷 Martin Fisch · CC BY-SA 2.0 · Wikimedia Commons"></td><td><span class="tag risk">不去</span></td><td>和芽庄一样受东北季风影响</td><td>红白沙丘很上相，<strong>但从胡志明单程 4–5 小时车程</strong>，7 天里花一天在路上不值，而且这个季节风大。</td><td>—</td></tr>
@@ -530,19 +543,21 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 </tbody></table></div>
 
 <h3 id="city-halong">4.2 下龙湾：12 月到底值不值，怎么订</h3>
-<div class="note-box"><p><span class="tag pick">第二版改了结论</span><strong>订。当前预报支持去，不用赌。</strong></p>
-<p>上一版我按历史平均写的是「12 月常起雾、寒潮会停航，所以要赌」。<strong>换成 2026-12-08 的实际预报之后，那几条担心一条都没出现</strong>：</p>
+<div class="note-box"><p><span class="tag risk">第三版把第二版的乐观改回来了</span><strong>还是订，但按「灰天」准备。</strong></p>
+<p>第一版我按历史平均说「常起雾、会停航、要赌」；第二版我按 ECMWF 的能见度场说「晴好、放心订」——<strong>第二版说过头了</strong>。换成 timeanddate / weather.com 这两个消费级预报源之后，船上那两天长这样：</p>
 <div class="tw"><table class="fixed">
-<colgroup><col style="width:22%"><col style="width:30%"><col style="width:48%"></colgroup>
-<thead><tr><th>担心什么</th><th>12/17–12/18 实际预报</th><th>怎么读</th></tr></thead>
+<colgroup><col style="width:14%"><col style="width:13%"><col style="width:13%"><col style="width:12%"><col style="width:48%"></colgroup>
+<thead><tr><th>日期</th><th>高/低</th><th>降水概率</th><th>降水量</th><th>天气描述与读法</th></tr></thead>
 <tbody>
-<tr><td><strong>雾</strong></td><td><strong>早晨最低能见度 24.1 km / 22.8 km</strong></td><td>这是晴好能见度，不是雾天。<strong>而且 12/18 的湿度从 84% 降到 74%</strong>——空气在变干，正是看石林最清楚的条件。</td></tr>
-<tr><td><strong>停航（大风）</strong></td><td><strong>51 个集合成员里，0 个出现 ≥40 km/h 的风</strong><br><span class="muted small">中位 18–21 km/h（3–4 级）</span></td><td>下龙湾停航的门槛通常是 6 级以上。<strong>整个集合里没有一个成员碰到这个门槛。</strong></td></tr>
-<tr><td><strong>海浪</strong></td><td><strong>0.3–0.6 m</strong><span class="muted small">（海浪模式只能给到 12/16，这是 12/14–12/16 的值）</span></td><td>几乎是平的。注意<strong>海浪模式的预报期只有 8 天，到不了 12/17</strong>——所以 12/17–12/18 的海况是用风速集合推的。</td></tr>
-<tr><td><strong>冷</strong></td><td><strong>中位 22.7 / 24.0°C</strong><br><span class="muted small">p10–p90 = 20–25</span></td><td>比历史平均（14–24°C）暖，和越南气象局说的「北部高于常年 2–3°C」对得上。<strong>防风外套够了。</strong></td></tr>
-<tr><td><strong>下雨</strong></td><td>雨&gt;5mm 概率 <strong>16% / 29%</strong></td><td><strong>12/17 是整个北段降水概率最低的一天</strong>，刚好是上船那天。</td></tr>
+<tr><td><strong>12/17 四</strong><br><span class="muted small">上船 + 主要景点</span></td><td>17 / 12°C<br><span class="muted small">体感 14</span></td><td><strong>45%</strong></td><td><strong>0.8 mm</strong></td><td>原文「Sprinkles late. Overcast.」= <strong>阴天，傍晚可能飘点毛毛雨</strong>。<span class="tag pick">这是两天里较好的一天</span>而行程正好把<strong>惊讶洞和提顶岛排在这天下午</strong>。</td></tr>
+<tr><td><strong>12/18 五</strong><br><span class="muted small">划船 + 返程</span></td><td>17 / 12°C<br><span class="muted small">体感 15</span></td><td><strong>67%</strong></td><td><strong>2.8 mm</strong></td><td>原文「Sprinkles. Overcast.」= <strong>阴天 + 零星小雨</strong>。这天上午只有鲁昂洞划船和 brunch，<strong>下雨影响不大</strong>。</td></tr>
 </tbody></table></div>
-<p><strong>但两件事不变：</strong>①<strong>仍然只订能免费改期/退的船</strong>——提前 9–10 天的降水预报本来就不该全信，保险成本是零；订之前直接问「遇到管理局因天气停航，是全额退、改期、还是只退一半？」②<strong>12/12–12/13 复查一次</strong>，那时候进到 5 天内，预报才算稳。</p></div>
+<p><strong>怎么读这两行：</strong></p><ul>
+<li><strong>游船不会因为这种天气停航。</strong>下龙湾停航看的是<strong>风</strong>（通常 6 级以上）和管理局的禁航令，不是阴天或小雨。<strong>两天合计 3.6 mm，属于「偶尔要撑伞」的量级。</strong></li>
+<li><strong>代价是拍不到蓝天版的下龙湾。</strong>这一周北越 7 天里有 6 天 Overcast——<strong>这不是下龙湾的问题，是整个北方的天气</strong>，换成宁平也一样灰。</li>
+<li><strong>海上体感 13–15°C</strong>，比岸上还低 2–3°C。<strong>防风防水外套是这趟最该带的一件衣服。</strong></li>
+<li><strong>仍然只订能免费改期/退的船。</strong>提前 9–10 天的预报不该全信，而这个保险是零成本的：订之前直接问「遇到管理局因天气停航，是全额退、改期、还是只退一半？」<strong>12/12–12/13 再看一次</strong>，真出现大风预警再切 <a href="#city-plans">宁平</a>。</li>
+</ul></div>
 <div class="tw"><table class="fixed">
 <colgroup><col style="width:18%"><col style="width:14%"><col style="width:20%"><col style="width:48%"></colgroup>
 <thead><tr><th>选哪片海</th><th>图</th><th>价格（2 天 1 晚）</th><th>差别</th></tr></thead>
@@ -612,7 +627,7 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 
 <section class="day-block" id="d3">
 <h3>D3 · 12/17 周四：河内 → 下龙湾，上船过夜</h3>
-<p class="day-lead"><strong>今天只有一件事：上船。</strong>早上八点游船公司的车来老城接，走高速 2.5–3 小时到下龙，中午上船，剩下的就交给船了。<strong>行李处理是今天唯一需要动脑的事</strong>：明天下船之后直接去机场，所以<strong>大行李最好一直留在车上或寄存在河内酒店</strong>（视你选哪种接驳），<strong>上船只带一个过夜包</strong>。<span class="tag pick">预报好</span>这两天的实际预报是<strong>能见度 24 km、浪 0.3–0.6 m、中位 23°C、无大风</strong>（见 <a href="#city-halong">4.2</a>），<strong>不用担心雾和停航</strong>；只有 12/12–12/13 复查时预报翻脸才切 <a href="#city-plans">方案 B（宁平）</a>。</p>
+<p class="day-lead"><strong>今天只有一件事：上船。</strong>早上八点游船公司的车来老城接，走高速 2.5–3 小时到下龙，中午上船，剩下的就交给船了。<strong>行李处理是今天唯一需要动脑的事</strong>：明天下船之后直接去机场，所以<strong>大行李最好一直留在车上或寄存在河内酒店</strong>（视你选哪种接驳），<strong>上船只带一个过夜包</strong>。<span class="tag risk">天气</span>这两天的预报是<strong>阴天、17/12°C、海上体感 14°C、降水概率 45%</strong>（见 <a href="#city-halong">4.2</a>）——<strong>雨很小、游船照开，但别指望蓝天，防风防水外套一定要带</strong>。只有 12/12–12/13 复查时出现大风预警才切 <a href="#city-plans">方案 B（宁平）</a>。</p>
 <div class="day-map-grid"><figure class="day-map-card wide"><div class="day-map" role="img" aria-label="D3 12/17 下龙湾地图"></div><figcaption><strong>河内老城 → 下龙国际游船港 → 惊讶洞 → 提顶岛 → 船上过夜</strong>。地图上的距离看着远，实际高速很好开。</figcaption></figure></div>
 <div class="tw itinerary-table-wrap pin-source"><table>
 <thead><tr><th>模块</th><th>地点安排</th><th>特色图片</th><th>备注</th></tr></thead>
@@ -646,7 +661,7 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 
 <section class="day-block" id="d5">
 <h3>D5 · 12/19 周六：胡志明市区整天 — 博物馆 → 法国区 → 躲正午 → 堤岸 → 黄昏步行街 → 夜景</h3>
-<p class="day-lead"><strong>这一天按天气重排过。</strong>预报给的是<strong>气温 33°C、体感 38°C、UV 6.8、降水概率 2%</strong>——不会下雨，但<strong>正午在户外走是真的受不了</strong>。所以顺序改成：<strong>上午全在室内（两座博物馆都有空调），12:00–15:30 彻底躲进室内，下午和黄昏才出门。</strong>附带的好处是<strong>阮惠步行街和市政厅本来就是天黑打灯最好看</strong>，挪到傍晚反而更对。主题没变：<strong>看这座城市怎么被反复改写</strong>——战争、殖民与统一、市场街市、华人区，最后是 461 米高楼上的天际线。段与段之间都打 Grab，<strong>一趟 ¥8–20</strong>。</p>
+<p class="day-lead"><strong>这一天按天气重排过。</strong>预报给的是<strong>气温 34/26°C、体感 34°C、降水概率 6%</strong>——不会下雨，但<strong>正午在户外走是真的受不了</strong>（12/12–12/15 那几天体感甚至到 39–41°C）。所以顺序改成：<strong>上午全在室内（两座博物馆都有空调），12:00–15:30 彻底躲进室内，下午和黄昏才出门。</strong>附带的好处是<strong>阮惠步行街和市政厅本来就是天黑打灯最好看</strong>，挪到傍晚反而更对。主题没变：<strong>看这座城市怎么被反复改写</strong>——战争、殖民与统一、市场街市、华人区，最后是 461 米高楼上的天际线。段与段之间都打 Grab，<strong>一趟 ¥8–20</strong>。</p>
 <div class="day-map-grid"><figure class="day-map-card wide"><div class="day-map" role="img" aria-label="D5 12/19 胡志明市区地图"></div><figcaption><strong>战争遗迹博物馆 → 统一宫 → 红教堂 / 中央邮局 / 书街 → 午餐 + 咖啡公寓（躲正午）→ 堤岸（天后庙 + 平西市场）→ 滨城市场 + 阮惠步行街（黄昏）→ Landmark 81</strong>。上午和傍晚在第一郡，正午在室内，下午去第五郡。</figcaption></figure></div>
 <div class="tw itinerary-table-wrap pin-source"><table>
 <thead><tr><th>模块</th><th>地点安排</th><th>特色图片</th><th>备注</th></tr></thead>
@@ -667,7 +682,7 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 
 <section class="day-block" id="d6">
 <h3>D6 · 12/20 周日：湄公河三角洲一日（美拖 + 槟椥）</h3>
-<p class="day-lead"><strong>这是「芽庄」那一格换来的一天，而且换得很值</strong>：12 月是南方干季，湄公河上不下雨、不晒毒太阳，水位也刚好。一天看到的是<strong>和城市完全相反的越南</strong>——椰林、水道、果园、渡船、弹唱。<strong>报一个一日团就行</strong>（含车、船、午餐、导游，¥150–350/人），不用自己折腾。<span class="tag risk">今天防晒是正事</span>预报：<strong>降水概率只有 10%，但气温 33°C、体感 38°C、UV 指数 7.6——这是全程紫外线最强的一天</strong>，而且船上没遮挡、水面还反光。<strong>帽子、墨镜、高倍防晒霜、一件薄长袖防晒衫，三个人都要。</strong><span class="tag risk">注意</span><strong>别报「古芝地道 + 湄公河」的组合团</strong>：那种要 12–13 小时，<strong>带爸妈太累</strong>。</p>
+<p class="day-lead"><strong>这是「芽庄」那一格换来的一天，而且换得很值</strong>：12 月是南方干季，湄公河上不下雨、不晒毒太阳，水位也刚好。一天看到的是<strong>和城市完全相反的越南</strong>——椰林、水道、果园、渡船、弹唱。<strong>报一个一日团就行</strong>（含车、船、午餐、导游，¥150–350/人），不用自己折腾。<span class="tag risk">今天防晒是正事</span>预报：<strong>气温 34/26°C、体感 36°C、降水概率 43%但雨量只有 0.3 mm</strong>（傍晚可能飘一阵）。<strong>船上没遮挡、水面还反光</strong>，帽子、墨镜、防晒霜、一件薄长袖防晒衫，三个人都要。<span class="tag risk">注意</span><strong>别报「古芝地道 + 湄公河」的组合团</strong>：那种要 12–13 小时，<strong>带爸妈太累</strong>。</p>
 <div class="day-map-grid"><figure class="day-map-card wide"><div class="day-map" role="img" aria-label="D6 12/20 湄公河三角洲地图"></div><figcaption><strong>胡志明第一郡 → 美拖（Mỹ Tho）→ 湄公河四岛 → 槟椥（Bến Tre）→ 回城</strong>。单程 1.5–2 小时，高速好走。</figcaption></figure></div>
 <div class="tw itinerary-table-wrap pin-source"><table>
 <thead><tr><th>模块</th><th>地点安排</th><th>特色图片</th><th>备注</th></tr></thead>
@@ -754,88 +769,136 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <div class="note-box"><p><strong>三个人怎么开房：</strong>越南酒店的标准房多数是「1 张大床」或「2 张单床」，<strong>三人房（Triple）不是每家都有</strong>。两个常见解法：①<strong>开两间标间</strong>（越南便宜，两间也就 ¥700–1,200/晚）；②<strong>开一间家庭房 / 套房 + 加床</strong>（加床通常 200,000–400,000₫）。<strong>订之前直接在订单备注里写明三位成人，并让酒店确认。</strong></p>
 <p><strong>积分房这一版没查。</strong>你手上有万豪和凯悦的分，<strong>越南这两家的积分价通常不划算</strong>——现金价本来就低（Sheraton Saigon US$343 是个例外，其余多在 US$100–150），用分换很难打到 ¥1.0/点以上的水平。<strong>如果要查，得登录各自账号看实时奖励价</strong>，下一轮可以做。</p></div>
 
-<h2 id="weather">8. 天气：不是历史平均，是 2026-12-08 拉的实际预报</h2>
-<p>你说得对，这一版不能用气候平均来排。下面全部换成了<strong>当前的数值预报</strong>：ECMWF 51 成员集合、GEFS 31 成员集合，加 ECMWF-IFS / ECMWF-AIFS / GFS / GEM / JMA 五个确定性模式互相对表，<strong>以及越南国家水文气象预报中心（NCHMF）12 月初发布的月度展望</strong>。取数时间 <strong>2026-12-08</strong>。</p>
-
-<div class="note-box"><p><strong>五条结论，其中三条推翻了上一版</strong></p><ol>
-<li><strong>厄尔尼诺你说对了，而且是「很强」级别。</strong>NCHMF 的 12 月展望原文：<strong>2026 年 11 月最后一周 Niño 3.4 区海温距平 +2.4°C</strong>，属于「很强」事件，<strong>有 79% 概率维持到 2027 年 2 月</strong>。NOAA 气候预测中心 11 月那期也还挂着 El Niño Advisory，并给了「有约 60% 概率成为 1950 年以来最强」的说法。<span class="muted small">（CPC 下一期 12 月 10 日发，出来可以再核一次。）</span></li>
-<li><span class="tag pick">推翻上一版</span><strong>它把北越推向了和历史平均相反的方向。</strong>NCHMF 的 12 月展望写：<strong>全国气温普遍高于常年，北部和北中部高 2–3°C，12 月冷空气活动比常年偏弱</strong>。实际预报对得上——<strong>河内 12/15–12/18 集合中位数 22.5–27.3°C，体感最高到 32°C</strong>，而历史平均只有 21–23°C。<strong>所以上一版叫你带薄羽绒是错的，带件薄外套就够了。</strong></li>
-<li><span class="tag pick">推翻上一版</span><strong>下龙湾那两天的预报，比历史平均好得多。</strong>12/17–12/18：<strong>早晨能见度 22–24 km（没有雾）、浪高 0.3–0.6 m、51 个集合成员里 0 个出现 ≥40 km/h 的风、中位气温 22.7–24.0°C</strong>。我上一版担心的「雾 + 停航」在当前预报里一个都没出现。<strong>从「要赌」改成「可以订」。</strong></li>
-<li><span class="tag risk">新问题</span><strong>真正要处理的变成了南方的热，不是雨。</strong>胡志明 12/18–12/21：<strong>气温 33–34°C、体感 38–39°C、UV 指数 6–7.6</strong>，而且<strong>几乎不下雨（51 个成员里只有 0–2% 超过 5 mm）</strong>。这比历史平均的 31–32°C 热了 2–3°C，<strong>所以 <a href="#d5">D5</a> 的顺序按「正午躲进室内」重排了。</strong></li>
-<li><strong>芽庄仍然不去，但理由换了。</strong>见下面 <a href="#weather-nhatrang">8.3</a>——新理由比旧理由硬。</li>
-</ol></div>
-
-<h3 id="weather-daily">8.1 逐日实际预报（ECMWF 51 成员集合）</h3>
-<p>口径：<strong>Tmax 的集合中位数，括号里是 p10–p90</strong>（即 80% 的成员落在这个区间里）；「雨&gt;5mm 概率」= 51 个成员里当天降水超过 5 mm 的比例；体感和 UV 取多模式融合值。</p>
-<div class="tw"><table class="fixed">
-<colgroup><col style="width:9%"><col style="width:14%"><col style="width:21%"><col style="width:12%"><col style="width:10%"><col style="width:34%"></colgroup>
-<thead><tr><th>日期</th><th>在哪</th><th>Tmax 中位数（p10–p90）</th><th>雨&gt;5mm<br>概率</th><th>体感 /<br>UV</th><th>对行程意味着什么</th></tr></thead>
-<tbody>
-<tr><td><strong>D1</strong><br>12/15 二</td><td>河内</td><td><strong>22.5°C</strong><span class="muted small">（18.7–25.6）</span></td><td>24%</td><td>27°C<br>UV 0.6</td><td>落地当天最舒服的温度。<strong>UV 0.6 = 阴天</strong>，还剑湖和老城走起来不晒。这天和 12/16 是整个北段降水概率最高的两天，<strong>折伞放包里</strong>。</td></tr>
-<tr><td><strong>D2</strong><br>12/16 三</td><td>河内</td><td><strong>24.0°C</strong><span class="muted small">（18.4–29.4）</span></td><td>25%</td><td>32°C<br>UV 2.2</td><td>走 8 公里那天。<strong>体感 32°C——这是短袖天，不是外套天。</strong>巴亭广场和文庙都没什么遮阴，<strong>带水</strong>。</td></tr>
-<tr><td><strong>D3</strong><br>12/17 四</td><td>河内 → 下龙</td><td><strong>24.2 / 22.7°C</strong><span class="muted small">（河内 18.9–30.0<br>下龙 20.5–25.0）</span></td><td>14% / <strong>16%</strong></td><td>29°C<br>UV 1.6</td><td><span class="tag pick">上船这天运气不错</span><strong>整个北段降水概率最低的一天</strong>，而且<strong>下龙早晨能见度 24 km</strong>。甲板上 26°C，<strong>防风外套用得上但穿不住</strong>。</td></tr>
-<tr><td><strong>D4</strong><br>12/18 五</td><td>下龙 → 飞南方</td><td><strong>24.0°C</strong><span class="muted small">（20.2–25.2）</span></td><td>29%</td><td>30°C<br>UV 0.9</td><td>船上早晨能见度 23 km、湿度从 84% 掉到 74%——<strong>空气在变干，这是看石林最好的条件</strong>。晚上落地胡志明，<strong>下飞机就 25°C，直接换短袖</strong>。</td></tr>
-<tr><td><strong>D5</strong><br>12/19 六</td><td>胡志明</td><td><strong>33.0°C</strong><span class="muted small">（32.2–34.0）</span></td><td><strong>2%</strong></td><td><strong>38°C</strong><br>UV 6.8</td><td><span class="tag risk">今天是热的问题</span>基本不会下雨，但<strong>体感 38°C、UV 接近 7</strong>。<strong>12:00–15:30 别在户外</strong>，顺序已经按这个重排，见 <a href="#d5">D5</a>。</td></tr>
-<tr><td><strong>D6</strong><br>12/20 日</td><td>湄公河</td><td><strong>33.0°C</strong><span class="muted small">（美拖，融合值）</span></td><td><strong>10%</strong></td><td><strong>38°C</strong><br>UV 7.6</td><td>船上没遮挡、水面反光，<strong>UV 7.6 是全程最高</strong>。<strong>帽子 + 防晒霜 + 长袖防晒衫，三个人都要</strong>。几乎不会下雨。</td></tr>
-<tr><td><strong>D7</strong><br>12/21 一</td><td>胡志明 → 回</td><td><strong>33.2°C</strong><span class="muted small">（31.9–34.1）</span></td><td><strong>2%</strong></td><td><strong>38°C</strong><br>UV 6.0</td><td>上午买手信没问题，<strong>11 点之后进室内</strong>。下午 4 点的飞机，正好躲开最热那几个小时。</td></tr>
+<h2 id="weather">8. 天气：13 个地点 × 11 天，全表</h2>
+<p>来源：<strong><a href="https://www.timeanddate.com/weather/vietnam/hanoi/ext">timeanddate.com</a> 的 14 天逐日预报（数据提供方 CustomWeather）</strong>，2026-12-08 上午（河内时间）那一版。华氏已换算成摄氏。<strong>这一节就是原始预报，不做解释，你自己筛。</strong>下面 8.3 才是我的读法。</p>
+<div class="note-box"><p><strong>两个必须先说的坑</strong></p><ol><li><strong>这个源按经纬度就近匹配气象站，所以有几个地点共用一个站。</strong>哪几个共用，下表「站点」列里写了。宁平用河内的站、美拖用胡志明的站、会安用岘港的站——这三组距离近、地形相同，当代理没问题。</li><li><strong>山区完全不准。</strong>大叻（海拔 1,500 m）匹配到了<strong>芽庄</strong>的站，数据和芽庄一模一样，<strong>直接作废，已从表里删掉</strong>；沙巴（1,600 m）匹配到山下的老街，<strong>那一行的温度要再减 8–12°C 才接近实际</strong>。这两个地方本来也不在行程里。</li></ol></div>
+<h3 id="weather-grid">8.1 全表（高/低 °C · 降水概率）</h3>
+<p><strong>灰底的 7 列就是你们的行程日（12/15–12/21）。</strong>每格上行是最高/最低气温（°C），下行是降水概率。</p>
+<div class="wx-wrap"><table class="wx-grid">
+<colgroup><col style="width:92px"><col style="width:58px"><col style="width:58px"><col style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col class="trip" style="width:58px"><col style="width:58px"></colgroup>
+<thead><tr><th>地点</th><th>12/12<br>六</th><th>12/13<br>日</th><th>12/14<br>一</th><th>12/15<br>二</th><th>12/16<br>三</th><th>12/17<br>四</th><th>12/18<br>五</th><th>12/19<br>六</th><th>12/20<br>日</th><th>12/21<br>一</th><th>12/22<br>二</th></tr></thead><tbody>
+<tr><td><strong>河内 / 宁平</strong></td><td><span class="t">21/17</span><br><span class="p">51%</span></td><td><span class="t">23/19</span><br><span class="p">45%</span></td><td><span class="t">22/16</span><br><span class="p">49%</span></td><td><span class="t">16/14</span><br><span class="p">57%</span></td><td><span class="t">16/13</span><br><span class="p">47%</span></td><td><span class="t">17/12</span><br><span class="p">40%</span></td><td><span class="t">17/12</span><br><span class="p">57%</span></td><td><span class="t">17/12</span><br><span class="p wet">67%</span></td><td><span class="t">17/12</span><br><span class="p">52%</span></td><td><span class="t">17/12</span><br><span class="p">5%</span></td><td><span class="t">17/12</span><br><span class="p">6%</span></td></tr>
+<tr><td><strong>下龙湾</strong></td><td><span class="t">22/18</span><br><span class="p">58%</span></td><td><span class="t">23/21</span><br><span class="p">41%</span></td><td><span class="t">22/18</span><br><span class="p">47%</span></td><td><span class="t">18/14</span><br><span class="p wet">60%</span></td><td><span class="t">16/13</span><br><span class="p wet">72%</span></td><td><span class="t">17/12</span><br><span class="p">45%</span></td><td><span class="t">17/12</span><br><span class="p wet">67%</span></td><td><span class="t">17/12</span><br><span class="p wet">63%</span></td><td><span class="t">17/12</span><br><span class="p">50%</span></td><td><span class="t">17/11</span><br><span class="p">6%</span></td><td><span class="t">17/11</span><br><span class="p">6%</span></td></tr>
+<tr><td><strong>胡志明 / 湄公河</strong></td><td><span class="t hot">34/25</span><br><span class="p">16%</span></td><td><span class="t hot">35/24</span><br><span class="p">21%</span></td><td><span class="t hot">36/24</span><br><span class="p">8%</span></td><td><span class="t hot">36/23</span><br><span class="p">5%</span></td><td><span class="t hot">34/26</span><br><span class="p">6%</span></td><td><span class="t hot">34/26</span><br><span class="p">46%</span></td><td><span class="t hot">34/26</span><br><span class="p">6%</span></td><td><span class="t hot">34/26</span><br><span class="p">6%</span></td><td><span class="t hot">34/26</span><br><span class="p">43%</span></td><td><span class="t hot">34/26</span><br><span class="p">59%</span></td><td><span class="t hot">34/26</span><br><span class="p">47%</span></td></tr>
+<tr><td><strong>美奈</strong></td><td><span class="t">32/23</span><br><span class="p">0%</span></td><td><span class="t">32/24</span><br><span class="p">0%</span></td><td><span class="t hot">33/23</span><br><span class="p">0%</span></td><td><span class="t hot">33/22</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">5%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td><td><span class="t">30/24</span><br><span class="p">6%</span></td></tr>
+<tr><td><strong>富国岛</strong></td><td><span class="t hot">34/25</span><br><span class="p">5%</span></td><td><span class="t hot">34/24</span><br><span class="p">4%</span></td><td><span class="t hot">34/24</span><br><span class="p">0%</span></td><td><span class="t hot">34/24</span><br><span class="p">5%</span></td><td><span class="t">32/26</span><br><span class="p">45%</span></td><td><span class="t">32/26</span><br><span class="p">50%</span></td><td><span class="t">32/26</span><br><span class="p">45%</span></td><td><span class="t">32/26</span><br><span class="p">6%</span></td><td><span class="t">32/26</span><br><span class="p">48%</span></td><td><span class="t">32/26</span><br><span class="p">54%</span></td><td><span class="t">32/26</span><br><span class="p">43%</span></td></tr>
+<tr><td><strong>芽庄</strong></td><td><span class="t">29/23</span><br><span class="p">24%</span></td><td><span class="t">30/23</span><br><span class="p">59%</span></td><td><span class="t">29/23</span><br><span class="p">38%</span></td><td><span class="t">29/22</span><br><span class="p">19%</span></td><td><span class="t">29/22</span><br><span class="p">52%</span></td><td><span class="t">28/22</span><br><span class="p">49%</span></td><td><span class="t">29/22</span><br><span class="p">16%</span></td><td><span class="t">29/22</span><br><span class="p">15%</span></td><td><span class="t">29/22</span><br><span class="p">59%</span></td><td><span class="t">28/22</span><br><span class="p wet">67%</span></td><td><span class="t">28/23</span><br><span class="p wet">67%</span></td></tr>
+<tr><td><strong>会安 / 岘港</strong></td><td><span class="t">29/23</span><br><span class="p">38%</span></td><td><span class="t">29/23</span><br><span class="p">6%</span></td><td><span class="t">29/23</span><br><span class="p">39%</span></td><td><span class="t">29/23</span><br><span class="p wet">60%</span></td><td><span class="t">27/22</span><br><span class="p">45%</span></td><td><span class="t">26/21</span><br><span class="p wet">74%</span></td><td><span class="t">26/21</span><br><span class="p wet">93%</span></td><td><span class="t">26/21</span><br><span class="p wet">64%</span></td><td><span class="t">26/21</span><br><span class="p wet">84%</span></td><td><span class="t">24/21</span><br><span class="p wet">80%</span></td><td><span class="t">24/21</span><br><span class="p wet">91%</span></td></tr>
+<tr><td><strong>顺化</strong></td><td><span class="t">27/22</span><br><span class="p">54%</span></td><td><span class="t">28/22</span><br><span class="p">38%</span></td><td><span class="t">29/22</span><br><span class="p">46%</span></td><td><span class="t">28/21</span><br><span class="p">57%</span></td><td><span class="t">22/19</span><br><span class="p wet">66%</span></td><td><span class="t">20/19</span><br><span class="p wet">93%</span></td><td><span class="t">20/19</span><br><span class="p wet">93%</span></td><td><span class="t">20/19</span><br><span class="p wet">73%</span></td><td><span class="t">20/18</span><br><span class="p wet">83%</span></td><td><span class="t">19/18</span><br><span class="p">59%</span></td><td><span class="t">19/18</span><br><span class="p wet">81%</span></td></tr>
+<tr><td><strong>沙巴<br><span class="tag risk">不准</span></strong></td><td><span class="t">21/17</span><br><span class="p">44%</span></td><td><span class="t">26/17</span><br><span class="p">21%</span></td><td><span class="t">23/17</span><br><span class="p">21%</span></td><td><span class="t">18/16</span><br><span class="p">49%</span></td><td><span class="t">24/14</span><br><span class="p">48%</span></td><td><span class="t">22/14</span><br><span class="p">52%</span></td><td><span class="t">22/14</span><br><span class="p wet">62%</span></td><td><span class="t">22/14</span><br><span class="p wet">60%</span></td><td><span class="t">23/14</span><br><span class="p">6%</span></td><td><span class="t">23/14</span><br><span class="p">6%</span></td><td><span class="t">22/14</span><br><span class="p">6%</span></td></tr>
 </tbody></table></div>
-<div class="note-box"><p><strong>一个很走运的时间点：冷空气在你们走之后才到北方。</strong>集合预报显示 <strong>12/20–12/21 有一股东北季风涌到北部</strong>，河内 Tmax 掉到 20°C 上下、下龙掉到 22°C（成员里 Tmax&lt;20°C 的比例从 12/17 的 20% 升到 12/21 的 35%）。<strong>你们 12/18 晚上就飞南方了，完整躲开。</strong>而同一股冷空气，正是让<strong>芽庄 12/20–12/22 转雨、起风</strong>的原因（见 <a href="#weather-nhatrang">8.3</a>）——又一条不去芽庄的理由。</p></div>
-
-<h3 id="weather-spread">8.2 为什么要看集合：这次模式分歧特别大</h3>
-<p>必须说清楚这一点，因为它决定了上面那些数字能信多少。<strong>各个模式对「河内这一周到底冷不冷」的看法差了 15°C</strong>：</p>
-<div class="tw"><table class="fixed">
-<colgroup><col style="width:24%"><col style="width:40%"><col style="width:36%"></colgroup>
-<thead><tr><th>模式</th><th>河内 12/16–12/19 Tmax</th><th>怎么看</th></tr></thead>
-<tbody>
-<tr><td><strong>ECMWF IFS</strong>（确定性）</td><td><strong>29–30°C</strong></td><td>最暖的一个。Open-Meteo 的 best_match 融合值跟的就是它，所以融合值也偏暖。</td></tr>
-<tr><td><strong>ECMWF AIFS</strong>（AI 版）</td><td>17–20°C</td><td>同一家的 AI 模式，和自家物理模式差 10°C。</td></tr>
-<tr><td><strong>GFS</strong>（美国）</td><td><strong>14–16°C</strong></td><td>最冷的一个，给了一次明显的寒潮。</td></tr>
-<tr><td>GEM（加拿大）/ JMA（日本）</td><td>17–22°C<span class="muted small">（只能看到 12/16–12/17）</span></td><td>偏冷一侧。</td></tr>
-<tr><td><strong>ECMWF 51 成员集合</strong><br><span class="tag pick">以这个为准</span></td><td><strong>中位数 24–27°C<br>p10–p90 = 18–30°C</strong><br>P(Tmax&lt;20°C) = <strong>16–24%</strong></td><td><strong>两个确定性模式各站在自己集合的一头</strong>。集合说：暖是主流（和 NCHMF 的「高 2–3°C」一致），<strong>但仍有约五分之一的可能性出现 20°C 以下的冷天</strong>。</td></tr>
+<p class="muted small"><strong>手机上左右滑动看后面的日期</strong>，左边那一列是固定的。红色 = 降水概率 ≥60%；橙色 = 最高气温 ≥33°C。站点归并：<strong>河内 / 宁平</strong>（宁平用的是同一个站（相距 90 km，地形相近，可当代理））；<strong>下龙湾</strong>（独立站点）；<strong>胡志明 / 湄公河</strong>（美拖用的是同一个站（相距 70 km，同在三角洲平原））；<strong>美奈</strong>（独立站点）；<strong>富国岛</strong>（独立站点）；<strong>芽庄</strong>（独立站点）；<strong>会安 / 岘港</strong>（同一个站（相距 30 km））；<strong>顺化</strong>（独立站点）；<strong>沙巴</strong>（站点在山下的老街，<strong>沙巴本身海拔 1,600 m，实际要再低 8–12°C，这一行不准</strong>）。</p>
+<h3 id="weather-detail">8.2 行程四地的逐日明细</h3>
+<p>只列你们真会待的四个地方，带上天气描述、体感温度、湿度和降水量——这是上面那张表的展开。</p>
+<h4>河内（D1–D3 上午）</h4>
+<div class="tw"><table class="fixed"><colgroup><col style="width:11%"><col style="width:12%"><col style="width:9%"><col style="width:30%"><col style="width:9%"><col style="width:10%"><col style="width:10%"><col style="width:9%"></colgroup>
+<thead><tr><th>日期</th><th>高/低 °C</th><th>体感</th><th>天气</th><th>湿度</th><th>降水概率</th><th>降水量</th><th>UV</th></tr></thead><tbody>
+<tr><td><strong>12/12 六</strong></td><td><strong>21 / 17</strong></td><td>21°C</td><td>Passing showers. Overcast.</td><td>80%</td><td>51%</td><td>0.10"</td><td>0</td></tr>
+<tr><td><strong>12/13 日</strong></td><td><strong>23 / 19</strong></td><td>23°C</td><td>Passing showers. Overcast.</td><td>78%</td><td>45%</td><td>0.08"</td><td>0</td></tr>
+<tr><td><strong>12/14 一</strong></td><td><strong>22 / 16</strong></td><td>18°C</td><td>Light rain. Overcast.</td><td>83%</td><td>49%</td><td>0.23"</td><td>0</td></tr>
+<tr><td><strong>12/15 二</strong> <span class="tag pick">行程日</span></td><td><strong>16 / 14</strong></td><td>16°C</td><td>Sprinkles. Overcast.</td><td>83%</td><td>57%</td><td>0.10"</td><td>0</td></tr>
+<tr><td><strong>12/16 三</strong> <span class="tag pick">行程日</span></td><td><strong>16 / 13</strong></td><td>16°C</td><td>Sprinkles early. Overcast.</td><td>73%</td><td>47%</td><td>0.03"</td><td>0</td></tr>
+<tr><td><strong>12/17 四</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Overcast.</td><td>62%</td><td>40%</td><td>0.01"</td><td>0</td></tr>
+<tr><td><strong>12/18 五</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Sprinkles late. Overcast.</td><td>61%</td><td>57%</td><td>0.05"</td><td>0</td></tr>
+<tr><td><strong>12/19 六</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Light rain. Overcast.</td><td>77%</td><td><strong style="color:#a8071a">67%</strong></td><td>0.19"</td><td>0</td></tr>
+<tr><td><strong>12/20 日</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Cloudy.</td><td>45%</td><td>52%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/21 一</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Morning clouds.</td><td>40%</td><td>5%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/22 二</strong></td><td><strong>17 / 12</strong></td><td>17°C</td><td>Mostly cloudy.</td><td>49%</td><td>6%</td><td>0.00"</td><td>0</td></tr>
 </tbody></table></div>
-<div class="note-box"><p><strong>这些数字能信到什么程度：</strong></p><ul>
-<li><strong>12/15–12/18（提前 7–10 天）：气温有参考价值，降水的「哪天下」基本没有参考价值</strong>——只能看概率，不能看具体哪天。</li>
-<li><strong>12/19–12/21（提前 11–13 天）：只能当趋势看。</strong>好在南方那几天的信号非常一致（所有模式都说干热），分歧小。</li>
-<li><strong>真正该复核的时间点是 12/12–12/13</strong>，那时候 12/17–12/18 进到 5 天内，预报技巧会跳一个台阶。<strong>这是下龙湾 / 宁平的决策点</strong>，见 <a href="#weather-plan">8.4</a>。</li>
-<li>一个附带的好消息：NCHMF 说<strong>厄尔尼诺压制了南海的台风活动</strong>——2026 年 9 月中到 12 月 6 日<strong>整整三个月没有新的台风或热带低压</strong>（上一次这样是 2002 年），并且预计<strong>12 月不会有台风生成</strong>。12 月 6 日在西沙以南生成过一个热带低压，NCHMF 当时就判断它会减弱、不会登陆，次日已降到 6 级以下。</li>
-</ul></div>
-
-<h3 id="weather-nhatrang">8.3 重新评估芽庄：结论不变，理由换了（而且更硬）</h3>
-<p>上一版我说「12 月是芽庄全年最差的月份，约 103 mm / 14 个雨天」——<strong>那是历史平均，按你的要求，这一版不算数了。</strong>重新查的结果有意思：</p>
-<div class="tw"><table class="fixed">
-<colgroup><col style="width:22%"><col style="width:46%"><col style="width:32%"></colgroup>
-<thead><tr><th>证据</th><th>说了什么</th><th>对结论的作用</th></tr></thead>
-<tbody>
-<tr><td><strong>NCHMF 12 月展望</strong><br><span class="muted small">（官方，厄尔尼诺口径）</span></td><td><strong>庆和省（芽庄）12 月降水将比常年偏少 50–100 mm，相当于少 15–30%。</strong>顺化到岘港也一样偏少。</td><td><span class="tag opt">对芽庄有利</span><strong>厄尔尼诺确实让芽庄比往年干。</strong>我上一版那个理由被削弱了。</td></tr>
-<tr><td><strong>ECMWF 51 成员集合</strong><br><span class="muted small">12/14–12/21 逐日</span></td><td><strong>每一天</strong>的「雨&gt;5 mm 概率」都在 <strong>37%–76%</strong> 之间，中位降水 <strong>4.2–8.6 mm/天</strong>。12/15 是 73%、12/20 是 65%、12/21 是 73%。</td><td><span class="tag risk">对芽庄不利</span><strong>就算比常年少三成，这一周它仍然是四个候选里唯一天天有雨信号的。</strong></td></tr>
-<tr><td><strong>GEFS 31 成员</strong><span class="muted small">（只到 12/17）</span></td><td>明显更干：P(&gt;5mm) 只有 3–32%。</td><td><span class="tag risk">两家不一致</span>所以芽庄的雨<strong>不确定性很大</strong>——但「不确定」本身就是不该为它改行程的理由。</td></tr>
-<tr><td><strong>GFS 确定性</strong><span class="muted small">12/20–12/22</span></td><td><strong>24 mm / 20 mm 的雨 + 阵风 50–60 km/h</strong>（就是 8.1 里那股北方冷空气涌到中南部海岸）。</td><td><span class="tag risk">对芽庄不利</span>如果这个解成真，<strong>12/20 之后的芽庄是下雨 + 大风 + 停船</strong>。</td></tr>
-<tr><td><strong>对照：胡志明</strong></td><td>同一套集合，<strong>雨&gt;5mm 概率 0–2%，中位降水 0.6 mm/天</strong>。</td><td><span class="tag pick">决定性</span><strong>同样一天的时间，一个是 37–76% 概率下雨，一个是 2%。</strong></td></tr>
+<h4>下龙湾（D3–D4）</h4>
+<div class="tw"><table class="fixed"><colgroup><col style="width:11%"><col style="width:12%"><col style="width:9%"><col style="width:30%"><col style="width:9%"><col style="width:10%"><col style="width:10%"><col style="width:9%"></colgroup>
+<thead><tr><th>日期</th><th>高/低 °C</th><th>体感</th><th>天气</th><th>湿度</th><th>降水概率</th><th>降水量</th><th>UV</th></tr></thead><tbody>
+<tr><td><strong>12/12 六</strong></td><td><strong>22 / 18</strong></td><td>21°C</td><td>Passing showers. Overcast.</td><td>83%</td><td>58%</td><td>0.14"</td><td>0</td></tr>
+<tr><td><strong>12/13 日</strong></td><td><strong>23 / 21</strong></td><td>22°C</td><td>Passing showers. Overcast.</td><td>86%</td><td>41%</td><td>0.09"</td><td>0</td></tr>
+<tr><td><strong>12/14 一</strong></td><td><strong>22 / 18</strong></td><td>20°C</td><td>Sprinkles. Overcast.</td><td>85%</td><td>47%</td><td>0.13"</td><td>0</td></tr>
+<tr><td><strong>12/15 二</strong> <span class="tag pick">行程日</span></td><td><strong>18 / 14</strong></td><td>17°C</td><td>Sprinkles. Overcast.</td><td>84%</td><td><strong style="color:#a8071a">60%</strong></td><td>0.17"</td><td>0</td></tr>
+<tr><td><strong>12/16 三</strong> <span class="tag pick">行程日</span></td><td><strong>16 / 13</strong></td><td>15°C</td><td>Rain. Overcast.</td><td>90%</td><td><strong style="color:#a8071a">72%</strong></td><td>0.33"</td><td>0</td></tr>
+<tr><td><strong>12/17 四</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>14°C</td><td>Sprinkles late. Overcast.</td><td>75%</td><td>45%</td><td>0.03"</td><td>0</td></tr>
+<tr><td><strong>12/18 五</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>15°C</td><td>Sprinkles. Overcast.</td><td>75%</td><td><strong style="color:#a8071a">67%</strong></td><td>0.11"</td><td>0</td></tr>
+<tr><td><strong>12/19 六</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>13°C</td><td>Isolated tstorms. Overcast.</td><td>81%</td><td><strong style="color:#a8071a">63%</strong></td><td>0.11"</td><td>0</td></tr>
+<tr><td><strong>12/20 日</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 12</strong></td><td>14°C</td><td>Overcast.</td><td>62%</td><td>50%</td><td>0.00"</td><td>0</td></tr>
+<tr><td><strong>12/21 一</strong> <span class="tag pick">行程日</span></td><td><strong>17 / 11</strong></td><td>14°C</td><td>Broken clouds.</td><td>49%</td><td>6%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/22 二</strong></td><td><strong>17 / 11</strong></td><td>14°C</td><td>Cloudy.</td><td>49%</td><td>6%</td><td>0.00"</td><td>3</td></tr>
 </tbody></table></div>
-<p><strong>所以：芽庄还是不去</strong>，但现在的说法是「<strong>当前预报里它是最湿的一个，而替代它的湄公河是最干的一个</strong>」，不是「历史上 12 月芽庄多雨」。<strong>顺带：中部的会安 / 岘港更不能碰</strong>——GFS 给岘港 12/18–12/22 的降水是 <strong>20 mm / 2.6 mm / 22 mm / 11 mm / 66 mm</strong>，ECMWF 也给到 7 mm 以上，是这次查的所有地方里最糟的。</p>
-
-<h3 id="weather-plan">8.4 避开坏天气：能动的三个杠杆</h3>
-<p>先说一句可能让你意外的话：<strong>按现在的预报，这套行程已经基本躲开了所有坏天气，不需要结构性改动。</strong>该去的地方（河内、下龙、胡志明、湄公河）这一周都是好天；不该去的（芽庄、会安岘港）本来就没排进去。真正剩下的只有三件事：</p>
-<div class="tw"><table class="fixed">
-<colgroup><col style="width:6%"><col style="width:20%"><col style="width:42%"><col style="width:32%"></colgroup>
-<thead><tr><th>#</th><th>杠杆</th><th>怎么做</th><th>什么时候用</th></tr></thead>
-<tbody>
-<tr><td>1</td><td><strong>胡志明躲正午<br></strong><span class="tag mustgo">已经改进行程了</span></td><td>体感 38°C、UV 7.5，<strong>12:00–15:30 全部安排在室内</strong>：午饭 → 咖啡公寓（有空调）→ 按摩。堤岸挪到 15:30 之后，滨城市场和阮惠步行街挪到黄昏（<strong>而且阮惠本来就是天黑后打灯最好看</strong>）。<strong>D5 的表已经按这个重排了。</strong></td><td><strong>一定会用到。</strong>这是整趟唯一一个「天气确定会不舒服」的点，而且概率接近 100%。</td></tr>
-<tr><td>2</td><td><strong>下龙 → 宁平<br>的切换</strong><span class="tag opt">降级为备选</span></td><td>上一版这是「大概率要用」的 Plan B，<strong>现在降级为「大概率用不上」</strong>。触发条件改成：<strong>12/12–12/13 复查时，如果 12/17–12/18 的能见度预报掉到 5 km 以下、或出现 ≥40 km/h 的风</strong>，再切宁平。<strong>当前预报：能见度 22–24 km，≥40 km/h 的风在 51 个成员里出现 0 次。</strong></td><td><strong>12/12–12/13 复查那一次。</strong>订游船时仍然要确认免费改期条款——这是成本很低的保险，不因为预报好就省掉。</td></tr>
-<tr><td>3</td><td><strong>北方留一件长袖</strong></td><td>集合说有 <strong>16–24% 的概率</strong>河内那几天 Tmax 掉到 20°C 以下（GFS 那个解是 14–16°C）。<strong>不用带羽绒，但每人带一件薄长袖 + 一件防风外套</strong>，下龙甲板上也要用。</td><td>只有 20% 左右的可能性，<strong>但代价只是一件衣服。</strong></td></tr>
-<tr><td><span class="tag risk">✗</span></td><td><del>换去大叻避暑</del></td><td>大叻这一周预报 <strong>23.5–24.4°C / 夜间 13–15°C、几乎不下雨</strong>，确实凉快舒服。<strong>但从胡志明过去要 6–7 小时大巴或一段飞机</strong>，为了躲一天热搭进去两个半天，不值。</td><td>不建议。记在这里是因为它确实是这一周全越南天气最舒服的地方。</td></tr>
-<tr><td><span class="tag risk">✗</span></td><td><del>换去富国岛</del></td><td>预报 30–32°C，但<strong>降水概率比胡志明高得多</strong>（GFS 44–52%、ECMWF 18–29%），还要多飞一段。<strong>比胡志明差。</strong></td><td>不建议。</td></tr>
+<h4>胡志明 / 湄公河（D4 晚–D7）</h4>
+<div class="tw"><table class="fixed"><colgroup><col style="width:11%"><col style="width:12%"><col style="width:9%"><col style="width:30%"><col style="width:9%"><col style="width:10%"><col style="width:10%"><col style="width:9%"></colgroup>
+<thead><tr><th>日期</th><th>高/低 °C</th><th>体感</th><th>天气</th><th>湿度</th><th>降水概率</th><th>降水量</th><th>UV</th></tr></thead><tbody>
+<tr><td><strong>12/12 六</strong></td><td><strong>34 / 25</strong></td><td>39°C</td><td>Showers late. Afternoon clouds.</td><td>62%</td><td>16%</td><td>0.02"</td><td>3</td></tr>
+<tr><td><strong>12/13 日</strong></td><td><strong>35 / 24</strong></td><td>39°C</td><td>Isolated tstorms late. Overcast.</td><td>62%</td><td>21%</td><td>0.03"</td><td>3</td></tr>
+<tr><td><strong>12/14 一</strong></td><td><strong>36 / 24</strong></td><td>39°C</td><td>Isolated tstorms late. Overcast.</td><td>56%</td><td>8%</td><td>0.01"</td><td>3</td></tr>
+<tr><td><strong>12/15 二</strong> <span class="tag pick">行程日</span></td><td><strong>36 / 23</strong></td><td>41°C</td><td>High level clouds.</td><td>53%</td><td>5%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/16 三</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>34°C</td><td>Mostly cloudy.</td><td>46%</td><td>6%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/17 四</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>35°C</td><td>Isolated tstorms. Overcast.</td><td>52%</td><td>46%</td><td>0.02"</td><td>3</td></tr>
+<tr><td><strong>12/18 五</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>35°C</td><td>Cloudy.</td><td>51%</td><td>6%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/19 六</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>34°C</td><td>High level clouds.</td><td>47%</td><td>6%</td><td>0.00"</td><td>3</td></tr>
+<tr><td><strong>12/20 日</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>36°C</td><td>Sprinkles late. Mostly cloudy.</td><td>53%</td><td>43%</td><td>0.01"</td><td>3</td></tr>
+<tr><td><strong>12/21 一</strong> <span class="tag pick">行程日</span></td><td><strong>34 / 26</strong></td><td>36°C</td><td>Sprinkles late. Broken clouds.</td><td>58%</td><td>59%</td><td>0.02"</td><td>3</td></tr>
+<tr><td><strong>12/22 二</strong></td><td><strong>34 / 26</strong></td><td>34°C</td><td>Sprinkles late. Mostly cloudy.</td><td>49%</td><td>47%</td><td>0.01"</td><td>3</td></tr>
+</tbody></table></div>
+<h4>芽庄（没去，留作对照）</h4>
+<div class="tw"><table class="fixed"><colgroup><col style="width:11%"><col style="width:12%"><col style="width:9%"><col style="width:30%"><col style="width:9%"><col style="width:10%"><col style="width:10%"><col style="width:9%"></colgroup>
+<thead><tr><th>日期</th><th>高/低 °C</th><th>体感</th><th>天气</th><th>湿度</th><th>降水概率</th><th>降水量</th><th>UV</th></tr></thead><tbody>
+<tr><td><strong>12/12 六</strong></td><td><strong>29 / 23</strong></td><td>32°C</td><td>Showers late. Mostly sunny.</td><td>79%</td><td>24%</td><td>0.01"</td><td>3</td></tr>
+<tr><td><strong>12/13 日</strong></td><td><strong>30 / 23</strong></td><td>33°C</td><td>Isolated tstorms. Overcast.</td><td>76%</td><td>59%</td><td>0.28"</td><td>3</td></tr>
+<tr><td><strong>12/14 一</strong></td><td><strong>29 / 23</strong></td><td>32°C</td><td>Isolated tstorms. Mostly cloudy.</td><td>74%</td><td>38%</td><td>0.07"</td><td>3</td></tr>
+<tr><td><strong>12/15 二</strong> <span class="tag pick">行程日</span></td><td><strong>29 / 22</strong></td><td>32°C</td><td>Isolated tstorms. Broken clouds.</td><td>72%</td><td>19%</td><td>0.06"</td><td>3</td></tr>
+<tr><td><strong>12/16 三</strong> <span class="tag pick">行程日</span></td><td><strong>29 / 22</strong></td><td>32°C</td><td>Isolated tstorms. Increasing cloudiness.</td><td>76%</td><td>52%</td><td>0.06"</td><td>3</td></tr>
+<tr><td><strong>12/17 四</strong> <span class="tag pick">行程日</span></td><td><strong>28 / 22</strong></td><td>32°C</td><td>Isolated tstorms. Broken clouds.</td><td>76%</td><td>49%</td><td>0.06"</td><td>3</td></tr>
+<tr><td><strong>12/18 五</strong> <span class="tag pick">行程日</span></td><td><strong>29 / 22</strong></td><td>31°C</td><td>Tstorms early. High level clouds.</td><td>74%</td><td>16%</td><td>0.02"</td><td>3</td></tr>
+<tr><td><strong>12/19 六</strong> <span class="tag pick">行程日</span></td><td><strong>29 / 22</strong></td><td>31°C</td><td>Tstorms early. High level clouds.</td><td>75%</td><td>15%</td><td>0.02"</td><td>3</td></tr>
+<tr><td><strong>12/20 日</strong> <span class="tag pick">行程日</span></td><td><strong>29 / 22</strong></td><td>32°C</td><td>A few tstorms. Overcast.</td><td>78%</td><td>59%</td><td>0.23"</td><td>3</td></tr>
+<tr><td><strong>12/21 一</strong> <span class="tag pick">行程日</span></td><td><strong>28 / 22</strong></td><td>32°C</td><td>A few tstorms. Partly cloudy.</td><td>87%</td><td><strong style="color:#a8071a">67%</strong></td><td>0.59"</td><td>3</td></tr>
+<tr><td><strong>12/22 二</strong></td><td><strong>28 / 23</strong></td><td>32°C</td><td>A few tstorms. Partly cloudy.</td><td>86%</td><td><strong style="color:#a8071a">67%</strong></td><td>0.57"</td><td>3</td></tr>
 </tbody></table></div>
 
-<h3 id="weather-pack">8.5 带什么（按预报重写，和上一版不一样）</h3>
+<h3 id="weather-rank">8.3 排个序：这 7 天哪里天气好、哪里差</h3>
+<p>把 <strong>12/15–12/21 这 7 天</strong>的数字加总，按总降水量从少到多排。<strong>一眼结论：这一周南方明显好过北方，中部是灾难区。</strong></p>
 <div class="tw"><table class="fixed">
-<colgroup><col style="width:18%"><col style="width:40%"><col style="width:42%"></colgroup>
-<thead><tr><th>段落</th><th>实际预报</th><th>穿什么 / 带什么</th></tr></thead>
+<colgroup><col style="width:6%"><col style="width:17%"><col style="width:12%"><col style="width:11%"><col style="width:12%"><col style="width:10%"><col style="width:32%"></colgroup>
+<thead><tr><th>#</th><th>地点</th><th>7 天总降水</th><th>平均降水<br>概率</th><th>均高/低<br>均体感</th><th>阴天<br>天数</th><th>怎么读</th></tr></thead>
 <tbody>
-<tr><td><strong>河内</strong><br>D1–D3 上午</td><td>白天中位 22.5–24.2°C，<strong>体感 27–32°C</strong>，夜里 19–23°C，UV 很低（0.6–2.2，说明云多）</td><td><span class="tag pick">改了</span><strong>白天短袖 + 一件薄外套就够，不要带羽绒。</strong>夜里 20°C 上下，外套够用。<strong>折伞必带</strong>（降水概率 24–25%，多是毛毛雨）。<strong>防滑好走的鞋</strong>——老城人行道被摩托车占了，要走马路边。</td></tr>
-<tr><td><strong>下龙湾</strong><br>D3–D4</td><td>白天 22.7–24.0°C、<strong>体感 29–30°C</strong>，浪 0.3–0.6 m、风中位 18–21 km/h，<strong>能见度 22–24 km</strong></td><td><span class="tag pick">改了</span>甲板上风吹着会凉，<strong>一件防风外套够了，不需要厚衣服</strong>。早上看日出那 40 分钟最冷，<strong>加一条围巾</strong>。惊讶洞要爬约 100 级、提顶岛 400 多级台阶，<strong>抓地好的鞋</strong>。</td></tr>
-<tr><td><strong>胡志明<br>+ 湄公河</strong><br>D4 晚–D7</td><td><strong>33–34°C、体感 38–39°C、UV 6–7.6、几乎零降雨</strong></td><td><span class="tag risk">这才是重点</span><strong>短袖、透气长裤（进寺庙要遮膝）、帽子、墨镜、高倍防晒霜</strong>。<strong>湄公河那天每人再加一件薄长袖防晒衫</strong>（船上没遮挡 + 水面反光，UV 7.6）。<strong>水要一直带着</strong>，街边 500 ml 瓶装水 10,000₫。酒店和商场空调很猛，<strong>包里放一件薄外套对付室内外温差</strong>。</td></tr>
-<tr><td colspan="3"><strong>共同</strong>：常用药（肠胃药、晕船药）、转换插头（中国两脚可直插，三脚要转）、充电宝（<strong>只能随身</strong>）、湿纸巾、给爸妈各一个贴身证件袋。</td></tr>
+<tr><td>1</td><td><strong>美奈 Mui Ne</strong></td><td><strong>0.0 mm</strong></td><td><strong>6%</strong></td><td>30/24°C<br>体感 31</td><td><strong>0/7</strong></td><td><span class="tag pick">全表最好</span><strong>7 天一滴雨没有、一个阴天没有。</strong>整张表里唯一这样的地方。<strong>但它在胡志明东北 200 km，单程 4–5 小时车程</strong>，这趟塞不进去——记下来，下次。</td></tr>
+<tr><td>2</td><td><strong>胡志明 / 湄公河</strong><br><span class="muted small">D4 晚–D7</span></td><td><strong>1.3 mm</strong></td><td>24%</td><td><strong>34/26°C<br>体感 36</strong></td><td>4/7</td><td><span class="tag pick">行程里最好的一段</span><strong>基本不下雨</strong>（7 天加起来 1.3 mm），但<strong>很热</strong>——12/12–12/15 体感 39–41°C，之后稳定在 34–36°C。<strong>热是这一段唯一的问题，而且是确定会发生的。</strong></td></tr>
+<tr><td>3</td><td>富国岛</td><td>2.3 mm</td><td>36%</td><td>32/26°C<br>体感 35</td><td>6/7</td><td>也很干，但<strong>12/16 之后天天多云带零星阵雨</strong>，而且要多飞一段。比胡志明差一点。</td></tr>
+<tr><td>4</td><td><strong>河内 / 宁平</strong><br><span class="muted small">D1–D3 上午</span></td><td>9.7 mm</td><td>46%</td><td><strong>17/12°C<br>体感 17</strong></td><td><strong>6/7</strong></td><td><span class="tag risk">比我上一版说的凉得多</span><strong>7 天里 6 天 Overcast（阴）</strong>，天天有毛毛雨的可能，<strong>但雨量很小</strong>（单日 0.3–4.8 mm）。<strong>不会把行程浇掉，但基本见不到太阳。</strong></td></tr>
+<tr><td>5</td><td><strong>下龙湾</strong><br><span class="muted small">D3–D4</span></td><td><strong>19.0 mm</strong></td><td>52%</td><td>17/12°C<br><strong>体感 15</strong></td><td>6/7</td><td><span class="tag risk">要调预期</span><strong>7 天里 4 天降水概率 ≥60%。</strong>你们在船上的两天：<strong>12/17 是 45% / 0.8 mm（较好的那天）、12/18 是 67% / 2.8 mm</strong>。<strong>海上体感 13–15°C</strong>。雨量不大，但<strong>天天阴，别指望蓝天</strong>。</td></tr>
+<tr><td>6</td><td>芽庄<br><span class="muted small">（没去，对照用）</span></td><td>26.4 mm</td><td>40%</td><td>29/22°C<br>体感 32</td><td>2/7</td><td><strong>晴天其实比河内多</strong>（只有 2 天阴），但<strong>雷阵雨零星不断，7 天总雨量 26 mm，是南方几个点里最多的</strong>，12/21–12/22 还有 67% / 15 mm 的两天。<strong>美奈和富国岛都比它好</strong>——换句话说，<strong>就算要加一个南方海边，也轮不到芽庄。</strong></td></tr>
+<tr><td>7</td><td>会安 / 岘港</td><td><strong>96 mm</strong></td><td><strong>71%</strong></td><td>26/21°C<br>体感 25</td><td>5/7</td><td><span class="tag risk">灾难区</span><strong>7 天里 6 天降水概率 ≥60%</strong>，12/18 是 <strong>93% / 32 mm</strong>，12/20 <strong>84% / 24 mm</strong>，12/22 原文直接写 <strong>“Tons of rain”（51 mm）</strong>。<strong>幸好本来就没排。</strong></td></tr>
+<tr><td>8</td><td>顺化</td><td><strong>105 mm</strong></td><td><strong>75%</strong></td><td>21/19°C<br>体感 21</td><td>6/7</td><td><span class="tag risk">全表最差</span>12/17 和 12/18 连着两天 <strong>93%、Heavy rain</strong>（35 mm / 30 mm）。</td></tr>
+</tbody></table></div>
+
+<h3 id="weather-fix">8.4 这跟我上一版说的不一样——哪里说错了</h3>
+<p>上一版我拿 ECMWF 的集合中位数当结论，<strong>那个数偏暖，而且我把它当成了共识</strong>。换成消费级预报源之后有三处要改：</p>
+<div class="tw"><table class="fixed">
+<colgroup><col style="width:14%"><col style="width:28%"><col style="width:30%"><col style="width:28%"></colgroup>
+<thead><tr><th>项</th><th>我上一版说的</th><th>现在两个预报源说的</th><th>怎么改</th></tr></thead>
+<tbody>
+<tr><td><strong>河内冷不冷</strong></td><td><span class="tag risk">说错了</span>「22–27°C，体感最高 32°C，<strong>不用带厚衣服</strong>」</td><td><strong>timeanddate：16–17°C / 12–14°C，7 天 6 天阴。<br>weather.com：15–21°C，也是天天 Cloudy。</strong><br>两个独立的消费级源互相印证。</td><td><span class="tag mustgo">带厚一点</span><strong>按 16–17°C 准备</strong>：长袖 + 一件真正的外套（薄羽绒或抓绒都行），别只带薄风衣。</td></tr>
+<tr><td><strong>下龙湾</strong></td><td><span class="tag risk">太乐观</span>「能见度 22–24 km、放心订、不用担心雾」</td><td><strong>7 天里 4 天降水概率 ≥60%，天天 Overcast，船上两天 45% / 67%，海上体感 13–15°C。</strong></td><td><span class="tag opt">还是去</span><strong>雨量不大（两天合计约 3.6 mm），不会毁行程</strong>——但<strong>要按「灰天 + 凉 + 偶尔飘雨」来准备</strong>，防风防水外套必带。蓝天别指望。</td></tr>
+<tr><td><strong>芽庄</strong></td><td><span class="tag risk">说重了</span>「每天 37–76% 概率下超过 5 mm」</td><td><strong>平均 40%，7 天里只有 1 天 ≥60%，阴天只有 2 天</strong>——比我说的好。但<strong>7 天总雨量 26 mm，仍是南方点里最多的</strong>。</td><td><span class="tag opt">结论不变</span><strong>还是不加</strong>，但理由降级为「南方有更好的选择（美奈 0 mm、富国岛 2.3 mm）」，不是「芽庄天气很差」。</td></tr>
+<tr><td><strong>胡志明热</strong></td><td>「33–34°C，体感 38–39°C」</td><td><strong>34–36°C，体感 34–41°C</strong>——比我说的还热一点。</td><td><span class="tag pick">这条站得住</span><a href="#d5">D5</a> 按「正午躲室内」重排过，继续有效。</td></tr>
+</tbody></table></div>
+<p class="muted small"><strong>为什么会差这么多：</strong>ECMWF 的物理模式这一轮给的是「暖」解（河内 29–30°C），GFS 和 ECMWF 自家的 AI 模式给的是「冷」解（14–20°C）。我上一版用了集合中位数（22–27°C），正好夹在中间、但偏向了暖的一侧。<strong>weather.com 和 timeanddate 这两个商业预报源都站在冷的一侧</strong>——它们有自己的订正和本地化，提前一周以上通常比生模式输出更稳。<strong>这一版以它们为准。</strong></p>
+
+<h3 id="weather-plan">8.5 那要不要改行程</h3>
+<div class="note-box"><p><strong>结论：行程不用改，改的是预期和行李。</strong></p>
+<ul>
+<li><strong>最糟的三个地方（顺化、会安、岘港）本来就不在行程里</strong>，这一点两版、两个源都一致。</li>
+<li><strong>南段（胡志明 + 湄公河）是整趟天气最好的一段</strong>，7 天总降水 1.3 mm。<strong>唯一问题是热，已经靠 <a href="#d5">D5 的顺序</a>处理了。</strong></li>
+<li><strong>北段（河内 + 下龙湾）是弱项</strong>：凉、天天阴、毛毛雨不断。<strong>但雨量很小，景点都照常开</strong>，下龙湾的游船也不会因为这种天气停航（停航看的是风，不是阴天）。</li>
+<li><strong>下龙湾那两天里，12/17 明显好过 12/18（45% vs 67%）</strong>——而行程正好把<strong>惊讶洞和提顶岛这两个主要景点排在 12/17 下午</strong>，12/18 上午只剩划船和返程。<strong>顺序本来就是对的，不用动。</strong></li>
+</ul>
+<p><strong>如果你一定要换一个方案：</strong>唯一有意义的是<strong>砍掉下龙湾过夜游船，北方只留河内 2 天，把省下的一天给胡志明</strong>（南方 7 天总降水 1.3 mm vs 北方 19 mm）。<strong>但这是拿一个世界遗产换「不灰」</strong>，我不建议——19 mm 分摊到两天、而且主要景点那天只有 0.8 mm，这点雨不值得放弃下龙湾。<strong>美奈虽然是全表天气最好的，但在南方、单程 4–5 小时，这趟没法用。</strong></p></div>
+
+<h3 id="weather-pack">8.6 带什么（按这版预报改）</h3>
+<div class="tw"><table class="fixed">
+<colgroup><col style="width:18%"><col style="width:34%"><col style="width:48%"></colgroup>
+<thead><tr><th>段落</th><th>预报</th><th>带什么</th></tr></thead>
+<tbody>
+<tr><td><strong>河内 / 宁平</strong><br>D1–D3 上午</td><td><strong>17/12°C，体感 17°C</strong><br>7 天 6 天阴，降水概率 40–67%<br>但单日雨量只有 0.3–4.8 mm<br>UV 0</td><td><span class="tag mustgo">比上一版厚</span><strong>长袖 + 一件真外套</strong>（薄羽绒 / 抓绒 / 夹棉冲锋衣都行）。<strong>室内没暖气，晚上 12°C 会明显冷。</strong><strong>折伞必带</strong>——天天有毛毛雨的可能。防滑的鞋（老城石板路湿了滑）。</td></tr>
+<tr><td><strong>下龙湾</strong><br>D3–D4</td><td><strong>17/12°C，体感 13–15°C</strong>（海上风）<br>12/17 45% / 0.8 mm<br>12/18 67% / 2.8 mm<br>两天都 Overcast</td><td><span class="tag mustgo">最要紧的一件</span><strong>防风防水外套</strong>，甲板上和小艇上全靠它。再加<strong>围巾 + 帽子</strong>——早上看日出那会儿体感到 13°C。<strong>提顶岛 400 级台阶、惊讶洞 100 级，石阶会湿，鞋要抓地。</strong></td></tr>
+<tr><td><strong>胡志明<br>+ 湄公河</strong><br>D4 晚–D7</td><td><strong>34–36°C，体感 34–41°C</strong><br>降水概率多数 5–6%<br>7 天总降水 1.3 mm<br>UV 3（中等）</td><td><span class="tag risk">和北边完全相反</span><strong>短袖、透气长裤</strong>（寺庙要遮膝）、<strong>帽子、墨镜、防晒霜</strong>。<strong>湄公河那天船上没遮挡，再加一件薄长袖防晒衫。</strong>水一直带着。<strong>北段的厚外套在这里完全用不上，收进箱子。</strong></td></tr>
+<tr><td colspan="3"><strong>一句话：这趟要带两套衣服。</strong>北边 12–17°C 要真外套，南边 26–36°C 要防晒 —— 温差 20°C 以上，别只按一头准备。另：常用药、晕船药、转换插头（中国两脚可直插）、充电宝（<strong>只能随身</strong>）、爸妈各一个贴身证件袋。</td></tr>
 </tbody></table></div>
 
 <h2 id="practical">9. 钱、网、车、安全</h2>
@@ -866,9 +929,9 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <tr><td><strong>12/13 日</strong></td><td>湄公河一日团</td><td>订 12/20 的<strong>「美拖 + 槟椥」一日游</strong>（不是「古芝 + 湄公河」组合团）。Klook / Viator / 当地旅行社都行。</td></tr>
 <tr><td><strong>12/13–12/14</strong></td><td>买 eSIM + 换钱</td><td>三张 eSIM；换一点美元现金备用。<strong>在手机上装好 Grab 并绑卡</strong>（国内就能装，到了才装会很麻烦）。</td></tr>
 <tr><td><strong>12/12 之后<br>12/15 之前</strong></td><td><span class="tag mustgo">别忘</span><strong>PAI 入境前申报</strong></td><td><a href="https://prearrival.immigration.gov.vn/">prearrival.immigration.gov.vn</a>，三个人各一份，<strong>只能在入境前 72 小时内填</strong>。存好回执。</td></tr>
-<tr><td><strong>12/12–12/13</strong></td><td><span class="tag mustgo">预报复查点</span>重查下龙 + 河内</td><td><strong>这时 12/17–12/18 进到 5 天内，预报技巧跳一个台阶，这才是真正的决策点。</strong>看三个数：① <strong>下龙 12/17–12/18 的能见度</strong>（现在是 22–24 km，<strong>掉到 5 km 以下就切宁平</strong>）；② <strong>风速</strong>（现在 51 个成员 0 个 ≥40 km/h，<strong>出现 ≥40 km/h 就切</strong>）；③ <strong>河内 Tmax</strong>（现在中位 22–27°C，<strong>如果转成 GFS 那种 14–16°C 的解，就多塞一件厚外套</strong>）。</td></tr>
-<tr><td><strong>12/14 一</strong></td><td>收拾 + 最后一次看预报</td><td>按 <a href="#weather-pack">8.5</a> 收拾——<strong>重点是南方的防晒，不是北方的保暖</strong>。真要切宁平，这天改游船、订宁平一日团、加订河内第三晚。</td></tr>
-<tr><td><strong>12/14 一</strong></td><td>行李清单</td><td><span class="tag pick">第二版改了</span><strong>不要带羽绒。</strong>按预报：北段短袖 + 薄外套 + 折伞，下龙加一件防风外套和围巾；<strong>南段才是重点——帽子、墨镜、高倍防晒霜、薄长袖防晒衫（湄公河那天 UV 7.6）</strong>。另：常用药、晕船药、转换插头（中国两脚可直插）、充电宝（<strong>只能随身</strong>）、湿纸巾、爸妈各一个贴身证件袋。完整清单见 <a href="#weather-pack">8.5</a>。</td></tr>
+<tr><td><strong>12/12–12/13</strong></td><td><span class="tag mustgo">预报复查点</span>重查下龙 + 河内</td><td><strong>这时 12/17–12/18 进到 5 天内，预报才算稳，这是真正的决策点。</strong>上 <a href="https://www.timeanddate.com/weather/@20.95,107.08/ext">timeanddate 下龙湾那一页</a>和 weather.com 各看一眼，就看两件事：① <strong>有没有出现大风 / 雷暴预警</strong>（出现才切宁平；单纯阴天小雨不切）；② <strong>河内的最高气温</strong>（现在 16–17°C，<strong>再往下掉就要多带一件</strong>）。</td></tr>
+<tr><td><strong>12/14 一</strong></td><td>收拾 + 最后一次看预报</td><td>按 <a href="#weather-pack">8.6</a> 收拾——<strong>重点是南方的防晒，不是北方的保暖</strong>。真要切宁平，这天改游船、订宁平一日团、加订河内第三晚。</td></tr>
+<tr><td><strong>12/14 一</strong></td><td>行李清单</td><td><span class="tag mustgo">第三版又改了</span><strong>这趟要带两套衣服，温差 20°C。</strong>北段（河内 17/12°C、下龙海上体感 14°C）：<strong>长袖 + 一件真外套（薄羽绒/抓绒）+ 防风防水外套 + 围巾 + 折伞</strong>——<strong>我第二版说「不要带羽绒」是错的</strong>。南段（34/26°C）：短袖、透气长裤、帽子、墨镜、防晒霜、薄长袖防晒衫。另：常用药、晕船药、转换插头（中国两脚可直插）、充电宝（<strong>只能随身</strong>）、爸妈各一个贴身证件袋。完整清单见 <a href="#weather-pack">8.6</a>。</td></tr>
 <tr><td><strong>12/15 二</strong></td><td>出发</td><td><strong>6:50 前到首都 T3。</strong>随身：护照、电子签打印件、PAI 回执、酒店订单、少量美元。</td></tr>
 </tbody></table></div>
 
@@ -894,8 +957,8 @@ td img.big,p img.big{max-width:100%;max-height:190px;}
 <tr><td><strong>PAI 入境前申报</strong></td><td>evisa.gov.vn 首页「NOTES」里给出的链接 <a href="https://prearrival.immigration.gov.vn/">prearrival.immigration.gov.vn</a>；72 小时窗口来自多家中文攻略</td><td><span class="tag pick">链接是官方的</span>官网用的措辞是「强烈建议」而非「必须」，但<strong>不填会明显拖慢通关</strong>。72 小时窗口建议出发前自己在官网核一眼。</td></tr>
 <tr><td><strong>机票价格与班次</strong></td><td>Google 机票，2026-12-07 实查，<strong>人民币含税、1 位成人、单程、只看直飞</strong></td><td><span class="tag risk">会变</span>Google 的价格是聚合报价，<strong>实际以航司官网为准</strong>；<strong>三人同订时最后几个座位可能跳价舱</strong>。「12/16 涨到 ¥2,002、12/17 涨到 ¥4,800」是同一天同一次查询里读到的，<strong>反映的是低价舱售罄，不是票价上调</strong>。</td></tr>
 <tr><td><strong>汇率</strong></td><td>Google 财经，2026-12-08：<strong>1 CNY = 3,900 VND</strong>，1 USD = 6.67 CNY</td><td>每天都在动，<strong>当零头算</strong>。</td></tr>
-<tr><td><strong>天气（第二版）</strong></td><td><span class="tag pick">换成实际预报了</span>Open-Meteo 聚合的<strong>原始数值预报</strong>，2026-12-08 取数：<strong>ECMWF IFS 51 成员集合</strong>、<strong>GEFS 31 成员集合</strong>、确定性模式 ECMWF-IFS / ECMWF-AIFS / GFS / GEM / JMA、<strong>海浪模式</strong>与 GFS 小时能见度 / 湿度。</td><td><span class="tag pick">一手模式输出</span>不是别人的攻略，是模式自己的数。<strong>局限：</strong>①海浪模式只能给到 12/16，12/17–12/18 的海况是用风速集合推的；②<strong>提前 7–13 天，气温有技巧、降水的「哪天下」没有技巧</strong>，所以本页降水一律写成概率；③<strong>各模式对北越分歧极大（14–30°C）</strong>，所以以集合中位数 + p10–p90 为准，见 <a href="#weather-spread">8.2</a>。</td></tr>
-<tr><td><strong>厄尔尼诺 / 季度展望</strong></td><td>越南国家水文气象预报中心（NCHMF）2026 年 12 月月度展望，经 VietnamNet 转述；NOAA 气候预测中心 2026-11-12 ENSO Diagnostic Discussion 与 11-30 状态更新；dtinews / dantri 2026-12-06～12-08 的冷空气报道</td><td><span class="tag pick">官方口径</span>关键数字：<strong>11 月末 Niño 3.4 距平 +2.4°C、79% 概率维持「很强」到 2027 年 2 月</strong>；<strong>12 月全国气温高于常年，北部和北中部高 2–3°C，冷空气偏弱</strong>；<strong>庆和省（芽庄）降水偏少 50–100 mm</strong>；<strong>12 月预计无台风生成</strong>。<span class="tag risk">注意</span>NOAA CPC 的<strong>下一期 12 月 10 日才发</strong>，本页引的是 11 月那期；NCHMF 同时也说北部<strong>总降水量会比常年多 10–30 mm</strong>（暖而不干）。</td></tr>
+<tr><td><strong>天气（第三版）</strong></td><td><a href="https://www.timeanddate.com/weather/vietnam/hanoi/ext">timeanddate.com</a> 的 14 天逐日预报（数据提供方 <strong>CustomWeather</strong>），<strong>2026-12-08 上午河内时间那一版</strong>，13 个地点按经纬度各拉一次；用 <a href="https://weather.com/vn/hanoi/locality/hoan-kiem/tenday">weather.com（The Weather Channel）</a>的河内 15 天做交叉验证。原始快照存在 <code>data/weather-2026-12-08.json</code>。</td><td><span class="tag pick">消费级预报源，两家互相印证</span>两家对河内都给 <strong>15–17°C、天天 Cloudy</strong>，所以这一版采信它们。<span class="tag risk">两个局限</span>① <strong>按经纬度就近匹配气象站</strong>：宁平用了河内的站、美拖用了胡志明的站、会安用了岘港的站（都是 30–90 km，可接受）；<strong>大叻匹配到了芽庄的站，已从表里删除</strong>；沙巴匹配到山下的老街，温度要再减 8–12°C。② <strong>提前 7–14 天，降水的「哪天下」不可靠</strong>，看概率和总量，别看具体某一天。<strong>12/12–12/13 要再拉一次。</strong></td></tr>
+<tr><td><strong>上一版用过、这一版降级的</strong></td><td>ECMWF IFS 51 成员集合 / GEFS 31 成员集合 / GFS / ECMWF-AIFS / GEM / JMA（经 Open-Meteo）；越南气象局 NCHMF 12 月月度展望；NOAA CPC 11 月 ENSO 讨论</td><td><span class="tag risk">为什么降级</span>生模式这一轮分歧极大（河内 12/16–12/19 的最高气温，ECMWF 给 29–30°C、GFS 给 14–16°C），<strong>我第二版取了集合中位数 22–27°C，结果偏暖、和两个商业预报源都对不上</strong>。背景信息仍然成立且有用：<strong>今年是很强的厄尔尼诺</strong>（11 月末 Niño 3.4 距平 +2.4°C、79% 概率维持到 2027 年 2 月），<strong>12 月南海预计无台风</strong>。但<strong>具体到某一天的温度和降水，以第三版的消费级预报为准</strong>。</td></tr>
 <tr><td><strong>下龙湾 12 月状况</strong></td><td>vietnamtourism.com、bhayacruises.com、vinpearl、localvietnam、halongtrip 等游船运营方和旅游站</td><td><span class="tag risk">多数是运营方自己的内容</span>「雾、月底最重、中午转好、寒潮可能停航」这几条在多家口径里重叠，可信；<strong>「天气很好」那类说法要打折扣</strong>。价格区间（中位 US$140–160/人）来自船只横评，个别船 US$105–402。</td></tr>
 <tr><td><strong>门票与开放时间</strong></td><td>各景点的中文/英文攻略站汇总</td><td><span class="tag risk">普遍对不齐</span>统一宫的门票有 65,000₫ 和 80,000₫ 两种说法、开放时间有 07:00–18:00 和 08:00–16:30 两种；长安 2026-01-01 起成人票从 250,000₫ 涨到 300,000₫。<strong>本页写的是区间，到了以售票处为准。</strong></td></tr>
 <tr><td><strong>河内火车街状态</strong></td><td>Tuổi Trẻ（2026-08）、Vietcetera（2026-02 报道削减班次）、vietnamtourism.com（2026-10 更新）</td><td><span class="tag risk">随时在变</span>结论：<strong>还能进，但入口时开时封、班次减少了</strong>。去之前当天问一次。</td></tr>
