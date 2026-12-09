@@ -1,0 +1,2199 @@
+{
+ "河内 Hanoi": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 24,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "72%",
+    "pop": "65%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 21,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "74%",
+    "pop": "58%",
+    "amt": "0.11\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 22,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "79%",
+    "pop": "57%",
+    "amt": "0.10\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 26,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 27,
+    "hum": "72%",
+    "pop": "50%",
+    "amt": "0.08\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 22,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 22,
+    "hum": "79%",
+    "pop": "55%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 19,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 19,
+    "hum": "82%",
+    "pop": "51%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 19,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 19,
+    "hum": "82%",
+    "pop": "24%",
+    "amt": "0.06\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 18,
+    "lo": 16,
+    "cond": "Sprinkles. Overcast.",
+    "feels": 18,
+    "hum": "78%",
+    "pop": "46%",
+    "amt": "0.04\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 17,
+    "lo": 14,
+    "cond": "Sprinkles early. Overcast.",
+    "feels": 17,
+    "hum": "73%",
+    "pop": "51%",
+    "amt": "0.05\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 18,
+    "lo": 13,
+    "cond": "Rain. Overcast.",
+    "feels": 18,
+    "hum": "82%",
+    "pop": "68%",
+    "amt": "0.28\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 18,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 18,
+    "hum": "52%",
+    "pop": "52%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "50%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "40%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Broken clouds.",
+    "feels": 19,
+    "hum": "32%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 19,
+    "lo": 14,
+    "cond": "High level clouds.",
+    "feels": 19,
+    "hum": "39%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "下龙湾 Ha Long": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 23,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 22,
+    "hum": "77%",
+    "pop": "59%",
+    "amt": "0.11\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 22,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 23,
+    "hum": "76%",
+    "pop": "52%",
+    "amt": "0.10\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 23,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 22,
+    "hum": "82%",
+    "pop": "55%",
+    "amt": "0.11\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 26,
+    "lo": 21,
+    "cond": "Passing showers. Overcast.",
+    "feels": 26,
+    "hum": "78%",
+    "pop": "47%",
+    "amt": "0.10\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 24,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 23,
+    "hum": "77%",
+    "pop": "54%",
+    "amt": "0.13\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 22,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 22,
+    "hum": "81%",
+    "pop": "42%",
+    "amt": "0.09\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 21,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "82%",
+    "pop": "24%",
+    "amt": "0.08\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 20,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 19,
+    "hum": "79%",
+    "pop": "49%",
+    "amt": "0.07\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 18,
+    "lo": 15,
+    "cond": "Sprinkles. Overcast.",
+    "feels": 18,
+    "hum": "83%",
+    "pop": "58%",
+    "amt": "0.12\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 18,
+    "lo": 14,
+    "cond": "Light rain. Overcast.",
+    "feels": 18,
+    "hum": "86%",
+    "pop": "68%",
+    "amt": "0.30\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "62%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 19,
+    "lo": 15,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "57%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 19,
+    "lo": 15,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "45%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Mostly cloudy.",
+    "feels": 19,
+    "hum": "35%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 19,
+    "lo": 14,
+    "cond": "High level clouds.",
+    "feels": 19,
+    "hum": "38%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "宁平 Ninh Binh": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 24,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "72%",
+    "pop": "65%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 21,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "74%",
+    "pop": "58%",
+    "amt": "0.11\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 22,
+    "lo": 18,
+    "cond": "Passing showers. Overcast.",
+    "feels": 21,
+    "hum": "79%",
+    "pop": "57%",
+    "amt": "0.10\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 26,
+    "lo": 19,
+    "cond": "Passing showers. Overcast.",
+    "feels": 27,
+    "hum": "72%",
+    "pop": "50%",
+    "amt": "0.08\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 22,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 22,
+    "hum": "79%",
+    "pop": "55%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 19,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 19,
+    "hum": "82%",
+    "pop": "51%",
+    "amt": "0.15\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 19,
+    "lo": 17,
+    "cond": "Passing showers. Overcast.",
+    "feels": 19,
+    "hum": "82%",
+    "pop": "24%",
+    "amt": "0.06\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 18,
+    "lo": 16,
+    "cond": "Sprinkles. Overcast.",
+    "feels": 18,
+    "hum": "78%",
+    "pop": "46%",
+    "amt": "0.04\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 17,
+    "lo": 14,
+    "cond": "Sprinkles early. Overcast.",
+    "feels": 17,
+    "hum": "73%",
+    "pop": "51%",
+    "amt": "0.05\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 18,
+    "lo": 13,
+    "cond": "Rain. Overcast.",
+    "feels": 18,
+    "hum": "82%",
+    "pop": "68%",
+    "amt": "0.28\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 18,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 18,
+    "hum": "52%",
+    "pop": "52%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "50%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Overcast.",
+    "feels": 19,
+    "hum": "40%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 19,
+    "lo": 14,
+    "cond": "Broken clouds.",
+    "feels": 19,
+    "hum": "32%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 19,
+    "lo": 14,
+    "cond": "High level clouds.",
+    "feels": 19,
+    "hum": "39%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "胡志明 Saigon": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 36,
+    "lo": 27,
+    "cond": "Broken clouds.",
+    "feels": 40,
+    "hum": "61%",
+    "pop": "3%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 35,
+    "lo": 27,
+    "cond": "Scattered clouds.",
+    "feels": 40,
+    "hum": "53%",
+    "pop": "16%",
+    "amt": "0.02\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 36,
+    "lo": 27,
+    "cond": "Showers late. Afternoon clouds.",
+    "feels": 39,
+    "hum": "61%",
+    "pop": "23%",
+    "amt": "0.03\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Increasing cloudiness.",
+    "feels": 39,
+    "hum": "61%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Showers early. Overcast.",
+    "feels": 39,
+    "hum": "59%",
+    "pop": "39%",
+    "amt": "0.03\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 36,
+    "lo": 25,
+    "cond": "High level clouds.",
+    "feels": 40,
+    "hum": "54%",
+    "pop": "3%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Showers late. Overcast.",
+    "feels": 38,
+    "hum": "63%",
+    "pop": "17%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 33,
+    "lo": 25,
+    "cond": "Mostly cloudy.",
+    "feels": 33,
+    "hum": "47%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Cloudy.",
+    "feels": 35,
+    "hum": "49%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Scattered clouds.",
+    "feels": 35,
+    "hum": "49%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Scattered clouds.",
+    "feels": 36,
+    "hum": "54%",
+    "pop": "47%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Afternoon clouds.",
+    "feels": 36,
+    "hum": "54%",
+    "pop": "45%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 34,
+    "lo": 27,
+    "cond": "Afternoon clouds.",
+    "feels": 36,
+    "hum": "53%",
+    "pop": "4%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Mostly cloudy.",
+    "feels": 36,
+    "hum": "51%",
+    "pop": "49%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Mostly cloudy.",
+    "feels": 36,
+    "hum": "53%",
+    "pop": "44%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "头顿 Vung Tau": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 36,
+    "lo": 27,
+    "cond": "Broken clouds.",
+    "feels": 40,
+    "hum": "61%",
+    "pop": "3%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 35,
+    "lo": 27,
+    "cond": "Scattered clouds.",
+    "feels": 40,
+    "hum": "53%",
+    "pop": "16%",
+    "amt": "0.02\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 36,
+    "lo": 27,
+    "cond": "Showers late. Afternoon clouds.",
+    "feels": 39,
+    "hum": "61%",
+    "pop": "23%",
+    "amt": "0.03\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Increasing cloudiness.",
+    "feels": 39,
+    "hum": "61%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Showers early. Overcast.",
+    "feels": 39,
+    "hum": "59%",
+    "pop": "39%",
+    "amt": "0.03\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 36,
+    "lo": 25,
+    "cond": "High level clouds.",
+    "feels": 40,
+    "hum": "54%",
+    "pop": "3%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 36,
+    "lo": 26,
+    "cond": "Showers late. Overcast.",
+    "feels": 38,
+    "hum": "63%",
+    "pop": "17%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 33,
+    "lo": 25,
+    "cond": "Mostly cloudy.",
+    "feels": 33,
+    "hum": "47%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Cloudy.",
+    "feels": 35,
+    "hum": "49%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Scattered clouds.",
+    "feels": 35,
+    "hum": "49%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Scattered clouds.",
+    "feels": 36,
+    "hum": "54%",
+    "pop": "47%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Afternoon clouds.",
+    "feels": 36,
+    "hum": "54%",
+    "pop": "45%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 34,
+    "lo": 27,
+    "cond": "Afternoon clouds.",
+    "feels": 36,
+    "hum": "53%",
+    "pop": "4%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Mostly cloudy.",
+    "feels": 36,
+    "hum": "51%",
+    "pop": "49%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Sprinkles late. Mostly cloudy.",
+    "feels": 36,
+    "hum": "53%",
+    "pop": "44%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "美奈 Mui Ne": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 32,
+    "lo": 24,
+    "cond": "Morning clouds.",
+    "feels": 38,
+    "hum": "69%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 33,
+    "lo": 23,
+    "cond": "Mostly sunny.",
+    "feels": 37,
+    "hum": "64%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 33,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 37,
+    "hum": "63%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 32,
+    "lo": 24,
+    "cond": "High level clouds.",
+    "feels": 37,
+    "hum": "67%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 33,
+    "lo": 24,
+    "cond": "High level clouds.",
+    "feels": 36,
+    "hum": "63%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 33,
+    "lo": 23,
+    "cond": "Partly cloudy.",
+    "feels": 37,
+    "hum": "63%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 33,
+    "lo": 23,
+    "cond": "High level clouds.",
+    "feels": 37,
+    "hum": "60%",
+    "pop": "0%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 30,
+    "lo": 22,
+    "cond": "Broken clouds.",
+    "feels": 32,
+    "hum": "60%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 30,
+    "lo": 25,
+    "cond": "Partly cloudy.",
+    "feels": 32,
+    "hum": "62%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 30,
+    "lo": 25,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "58%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 30,
+    "lo": 25,
+    "cond": "High level clouds.",
+    "feels": 31,
+    "hum": "53%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 30,
+    "lo": 25,
+    "cond": "Scattered clouds.",
+    "feels": 31,
+    "hum": "51%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 30,
+    "lo": 25,
+    "cond": "Mostly sunny.",
+    "feels": 31,
+    "hum": "51%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 30,
+    "lo": 25,
+    "cond": "Partly cloudy.",
+    "feels": 31,
+    "hum": "51%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 30,
+    "lo": 25,
+    "cond": "High level clouds.",
+    "feels": 31,
+    "hum": "49%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "芽庄 Nha Trang": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Showers early. Mostly sunny.",
+    "feels": 34,
+    "hum": "81%",
+    "pop": "42%",
+    "amt": "0.03\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "78%",
+    "pop": "51%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "75%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 30,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 34,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 29,
+    "lo": 24,
+    "cond": "Isolated tstorms. Broken clouds.",
+    "feels": 33,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.11\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Mostly cloudy.",
+    "feels": 32,
+    "hum": "74%",
+    "pop": "24%",
+    "amt": "0.08\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 30,
+    "lo": 22,
+    "cond": "Showers late. High level clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "15%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Decreasing cloudiness.",
+    "feels": 32,
+    "hum": "76%",
+    "pop": "52%",
+    "amt": "0.05\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Passing showers. Broken clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "57%",
+    "amt": "0.09\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "73%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Scattered clouds.",
+    "feels": 33,
+    "hum": "80%",
+    "pop": "18%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "89%",
+    "pop": "84%",
+    "amt": "0.85\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "88%",
+    "pop": "83%",
+    "amt": "0.83\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 34,
+    "hum": "88%",
+    "pop": "81%",
+    "amt": "0.78\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 33,
+    "hum": "87%",
+    "pop": "69%",
+    "amt": "0.54\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "归仁 Quy Nhon": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Showers early. Mostly sunny.",
+    "feels": 34,
+    "hum": "81%",
+    "pop": "42%",
+    "amt": "0.03\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "78%",
+    "pop": "51%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "75%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 30,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 34,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 29,
+    "lo": 24,
+    "cond": "Isolated tstorms. Broken clouds.",
+    "feels": 33,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.11\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Mostly cloudy.",
+    "feels": 32,
+    "hum": "74%",
+    "pop": "24%",
+    "amt": "0.08\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 30,
+    "lo": 22,
+    "cond": "Showers late. High level clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "15%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Decreasing cloudiness.",
+    "feels": 32,
+    "hum": "76%",
+    "pop": "52%",
+    "amt": "0.05\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Passing showers. Broken clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "57%",
+    "amt": "0.09\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "73%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Scattered clouds.",
+    "feels": 33,
+    "hum": "80%",
+    "pop": "18%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "89%",
+    "pop": "84%",
+    "amt": "0.85\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "88%",
+    "pop": "83%",
+    "amt": "0.83\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 34,
+    "hum": "88%",
+    "pop": "81%",
+    "amt": "0.78\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 33,
+    "hum": "87%",
+    "pop": "69%",
+    "amt": "0.54\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "会安 Hoi An": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 32,
+    "lo": 25,
+    "cond": "Isolated tstorms late. Mostly cloudy.",
+    "feels": 36,
+    "hum": "71%",
+    "pop": "58%",
+    "amt": "0.06\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 29,
+    "lo": 24,
+    "cond": "Isolated tstorms. Broken clouds.",
+    "feels": 33,
+    "hum": "74%",
+    "pop": "63%",
+    "amt": "0.25\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "72%",
+    "pop": "12%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 30,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 33,
+    "hum": "70%",
+    "pop": "7%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "73%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Showers late. Mostly sunny.",
+    "feels": 32,
+    "hum": "70%",
+    "pop": "40%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Showers early. High level clouds.",
+    "feels": 32,
+    "hum": "71%",
+    "pop": "21%",
+    "amt": "0.02\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 27,
+    "lo": 23,
+    "cond": "Passing showers. Morning clouds.",
+    "feels": 28,
+    "hum": "84%",
+    "pop": "53%",
+    "amt": "0.02\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 27,
+    "lo": 23,
+    "cond": "Mostly sunny.",
+    "feels": 29,
+    "hum": "82%",
+    "pop": "48%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 27,
+    "lo": 23,
+    "cond": "Showers early. Mostly sunny.",
+    "feels": 28,
+    "hum": "80%",
+    "pop": "46%",
+    "amt": "0.03\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 27,
+    "lo": 23,
+    "cond": "Isolated tstorms. Overcast.",
+    "feels": 29,
+    "hum": "83%",
+    "pop": "51%",
+    "amt": "0.10\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 27,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 30,
+    "hum": "89%",
+    "pop": "93%",
+    "amt": "1.39\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 27,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 29,
+    "hum": "88%",
+    "pop": "83%",
+    "amt": "1.04\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 27,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 28,
+    "hum": "90%",
+    "pop": "88%",
+    "amt": "1.43\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 26,
+    "lo": 22,
+    "cond": "Isolated tstorms. Overcast.",
+    "feels": 27,
+    "hum": "78%",
+    "pop": "88%",
+    "amt": "1.48\"",
+    "uv": "0 (Low)"
+   }
+  ]
+ },
+ "顺化 Hue": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 31,
+    "lo": 24,
+    "cond": "Isolated tstorms late. Cloudy.",
+    "feels": 35,
+    "hum": "77%",
+    "pop": "63%",
+    "amt": "0.07\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 32,
+    "hum": "81%",
+    "pop": "71%",
+    "amt": "0.28\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 28,
+    "lo": 23,
+    "cond": "Passing showers. Scattered clouds.",
+    "feels": 31,
+    "hum": "80%",
+    "pop": "51%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 29,
+    "lo": 22,
+    "cond": "Passing showers. Scattered clouds.",
+    "feels": 32,
+    "hum": "77%",
+    "pop": "22%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 29,
+    "lo": 22,
+    "cond": "Showers late. Mostly sunny.",
+    "feels": 32,
+    "hum": "80%",
+    "pop": "44%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 29,
+    "lo": 22,
+    "cond": "Showers late. Mostly sunny.",
+    "feels": 32,
+    "hum": "76%",
+    "pop": "16%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 29,
+    "lo": 22,
+    "cond": "Passing showers. Increasing cloudiness.",
+    "feels": 31,
+    "hum": "80%",
+    "pop": "21%",
+    "amt": "0.07\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 25,
+    "lo": 22,
+    "cond": "Passing showers. Breaks of sun late.",
+    "feels": 25,
+    "hum": "86%",
+    "pop": "58%",
+    "amt": "0.12\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 25,
+    "lo": 21,
+    "cond": "Showers early. Morning clouds.",
+    "feels": 25,
+    "hum": "85%",
+    "pop": "50%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 25,
+    "lo": 20,
+    "cond": "Isolated tstorms. Overcast.",
+    "feels": 26,
+    "hum": "92%",
+    "pop": "57%",
+    "amt": "0.23\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 26,
+    "lo": 20,
+    "cond": "Isolated tstorms. Overcast.",
+    "feels": 27,
+    "hum": "93%",
+    "pop": "70%",
+    "amt": "0.35\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 26,
+    "lo": 21,
+    "cond": "Heavy rain. Overcast.",
+    "feels": 26,
+    "hum": "95%",
+    "pop": "94%",
+    "amt": "1.48\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 26,
+    "lo": 21,
+    "cond": "Tons of rain. Overcast.",
+    "feels": 26,
+    "hum": "91%",
+    "pop": "91%",
+    "amt": "1.81\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 25,
+    "lo": 20,
+    "cond": "Rain. Overcast.",
+    "feels": 24,
+    "hum": "93%",
+    "pop": "70%",
+    "amt": "0.45\"",
+    "uv": "0 (Low)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 24,
+    "lo": 20,
+    "cond": "Heavy rain. Overcast.",
+    "feels": 24,
+    "hum": "90%",
+    "pop": "79%",
+    "amt": "0.89\"",
+    "uv": "0 (Low)"
+   }
+  ]
+ },
+ "富国岛 Phu Quoc": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Overcast.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 34,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 38,
+    "hum": "54%",
+    "pop": "22%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Showers early. High level clouds.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "22%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Showers late. High level clouds.",
+    "feels": 40,
+    "hum": "60%",
+    "pop": "47%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Passing showers. High level clouds.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "47%",
+    "amt": "0.11\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 34,
+    "lo": 24,
+    "cond": "High level clouds.",
+    "feels": 37,
+    "hum": "59%",
+    "pop": "21%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 34,
+    "lo": 24,
+    "cond": "Showers late. High level clouds.",
+    "feels": 38,
+    "hum": "62%",
+    "pop": "17%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 32,
+    "lo": 23,
+    "cond": "High level clouds.",
+    "feels": 34,
+    "hum": "55%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 32,
+    "lo": 26,
+    "cond": "High level clouds.",
+    "feels": 34,
+    "hum": "55%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Afternoon clouds.",
+    "feels": 33,
+    "hum": "53%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Showers late. Overcast.",
+    "feels": 35,
+    "hum": "59%",
+    "pop": "47%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Broken clouds.",
+    "feels": 36,
+    "hum": "63%",
+    "pop": "52%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 32,
+    "lo": 27,
+    "cond": "Sprinkles late. Increasing cloudiness.",
+    "feels": 37,
+    "hum": "64%",
+    "pop": "52%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Cloudy.",
+    "feels": 36,
+    "hum": "61%",
+    "pop": "52%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Overcast.",
+    "feels": 35,
+    "hum": "57%",
+    "pop": "46%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "昆岛 Con Dao": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Overcast.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "5%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 34,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 38,
+    "hum": "54%",
+    "pop": "22%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 34,
+    "lo": 26,
+    "cond": "Showers early. High level clouds.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "22%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Showers late. High level clouds.",
+    "feels": 40,
+    "hum": "60%",
+    "pop": "47%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 34,
+    "lo": 25,
+    "cond": "Passing showers. High level clouds.",
+    "feels": 39,
+    "hum": "60%",
+    "pop": "47%",
+    "amt": "0.11\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 34,
+    "lo": 24,
+    "cond": "High level clouds.",
+    "feels": 37,
+    "hum": "59%",
+    "pop": "21%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 34,
+    "lo": 24,
+    "cond": "Showers late. High level clouds.",
+    "feels": 38,
+    "hum": "62%",
+    "pop": "17%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 32,
+    "lo": 23,
+    "cond": "High level clouds.",
+    "feels": 34,
+    "hum": "55%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 32,
+    "lo": 26,
+    "cond": "High level clouds.",
+    "feels": 34,
+    "hum": "55%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Afternoon clouds.",
+    "feels": 33,
+    "hum": "53%",
+    "pop": "6%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Showers late. Overcast.",
+    "feels": 35,
+    "hum": "59%",
+    "pop": "47%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Broken clouds.",
+    "feels": 36,
+    "hum": "63%",
+    "pop": "52%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 32,
+    "lo": 27,
+    "cond": "Sprinkles late. Increasing cloudiness.",
+    "feels": 37,
+    "hum": "64%",
+    "pop": "52%",
+    "amt": "0.02\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Cloudy.",
+    "feels": 36,
+    "hum": "61%",
+    "pop": "52%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 32,
+    "lo": 26,
+    "cond": "Sprinkles late. Overcast.",
+    "feels": 35,
+    "hum": "57%",
+    "pop": "46%",
+    "amt": "0.01\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ },
+ "大叻 Da Lat": {
+  "days": [
+   {
+    "day": "Thu Dec 10",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Showers early. Mostly sunny.",
+    "feels": 34,
+    "hum": "81%",
+    "pop": "42%",
+    "amt": "0.03\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 11",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "78%",
+    "pop": "51%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 12",
+    "hi": 30,
+    "lo": 24,
+    "cond": "Mostly sunny.",
+    "feels": 33,
+    "hum": "75%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 13",
+    "hi": 30,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 34,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.01\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 14",
+    "hi": 29,
+    "lo": 24,
+    "cond": "Isolated tstorms. Broken clouds.",
+    "feels": 33,
+    "hum": "76%",
+    "pop": "41%",
+    "amt": "0.11\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 15",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Mostly cloudy.",
+    "feels": 32,
+    "hum": "74%",
+    "pop": "24%",
+    "amt": "0.08\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 16",
+    "hi": 30,
+    "lo": 22,
+    "cond": "Showers late. High level clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "15%",
+    "amt": "0.00\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 17",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Decreasing cloudiness.",
+    "feels": 32,
+    "hum": "76%",
+    "pop": "52%",
+    "amt": "0.05\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Fri Dec 18",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Passing showers. Broken clouds.",
+    "feels": 32,
+    "hum": "75%",
+    "pop": "57%",
+    "amt": "0.09\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Sat Dec 19",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Sunny.",
+    "feels": 32,
+    "hum": "73%",
+    "pop": "8%",
+    "amt": "0.00\"",
+    "uv": "5 (Moderate)"
+   },
+   {
+    "day": "Sun Dec 20",
+    "hi": 29,
+    "lo": 23,
+    "cond": "Isolated tstorms. Scattered clouds.",
+    "feels": 33,
+    "hum": "80%",
+    "pop": "18%",
+    "amt": "0.04\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Mon Dec 21",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "89%",
+    "pop": "84%",
+    "amt": "0.85\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Tue Dec 22",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 35,
+    "hum": "88%",
+    "pop": "83%",
+    "amt": "0.83\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Wed Dec 23",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Cloudy.",
+    "feels": 34,
+    "hum": "88%",
+    "pop": "81%",
+    "amt": "0.78\"",
+    "uv": "3 (Moderate)"
+   },
+   {
+    "day": "Thu Dec 24",
+    "hi": 29,
+    "lo": 23,
+    "cond": "A few tstorms. Overcast.",
+    "feels": 33,
+    "hum": "87%",
+    "pop": "69%",
+    "amt": "0.54\"",
+    "uv": "3 (Moderate)"
+   }
+  ]
+ }
+}
