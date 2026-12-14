@@ -1,0 +1,1218 @@
+{
+ "河内": [
+  {
+   "md": "12/14",
+   "hi": 24,
+   "lo": 17,
+   "cond": "Passing showers. Overcast.",
+   "feels": "20 °C",
+   "hum": "82%",
+   "pop": "73%",
+   "amt": "4.2 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 19,
+   "lo": 16,
+   "cond": "Passing showers. Overcast.",
+   "feels": "18 °C",
+   "hum": "81%",
+   "pop": "70%",
+   "amt": "3.9 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 18,
+   "lo": 15,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "18 °C",
+   "hum": "82%",
+   "pop": "64%",
+   "amt": "3.4 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 18,
+   "lo": 14,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "17 °C",
+   "hum": "79%",
+   "pop": "50%",
+   "amt": "2.8 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 19,
+   "lo": 16,
+   "cond": "Passing showers. Overcast.",
+   "feels": "19 °C",
+   "hum": "77%",
+   "pop": "50%",
+   "amt": "3.1 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 16,
+   "lo": 12,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "13 °C",
+   "hum": "74%",
+   "pop": "52%",
+   "amt": "4.1 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 14,
+   "lo": 12,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "12 °C",
+   "hum": "62%",
+   "pop": "43%",
+   "amt": "1.1 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 17,
+   "lo": 12,
+   "cond": "Overcast.",
+   "feels": "16 °C",
+   "hum": "56%",
+   "pop": "20%",
+   "amt": "0.2 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 19,
+   "lo": 12,
+   "cond": "Mostly cloudy.",
+   "feels": "18 °C",
+   "hum": "52%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 20,
+   "lo": 15,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "20 °C",
+   "hum": "68%",
+   "pop": "47%",
+   "amt": "1.0 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Sprinkles early. Overcast.",
+   "feels": "20 °C",
+   "hum": "66%",
+   "pop": "51%",
+   "amt": "0.9 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Cloudy.",
+   "feels": "20 °C",
+   "hum": "58%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Sprinkles late. Overcast.",
+   "feels": "20 °C",
+   "hum": "68%",
+   "pop": "50%",
+   "amt": "0.5 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Breaks of sun late.",
+   "feels": "20 °C",
+   "hum": "53%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Overcast.",
+   "feels": "20 °C",
+   "hum": "66%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  }
+ ],
+ "下龙湾": [
+  {
+   "md": "12/14",
+   "hi": 23,
+   "lo": 19,
+   "cond": "Passing showers. Overcast.",
+   "feels": "22 °C",
+   "hum": "80%",
+   "pop": "51%",
+   "amt": "2.2 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 22,
+   "lo": 18,
+   "cond": "Passing showers. Overcast.",
+   "feels": "20 °C",
+   "hum": "81%",
+   "pop": "55%",
+   "amt": "2.5 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 20,
+   "lo": 17,
+   "cond": "Passing showers. Overcast.",
+   "feels": "20 °C",
+   "hum": "79%",
+   "pop": "58%",
+   "amt": "2.7 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 20,
+   "lo": 16,
+   "cond": "Passing showers. Overcast.",
+   "feels": "20 °C",
+   "hum": "77%",
+   "pop": "51%",
+   "amt": "2.0 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 21,
+   "lo": 17,
+   "cond": "Passing showers. Overcast.",
+   "feels": "20 °C",
+   "hum": "76%",
+   "pop": "48%",
+   "amt": "2.6 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 18,
+   "lo": 12,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "16 °C",
+   "hum": "74%",
+   "pop": "48%",
+   "amt": "2.8 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 14,
+   "lo": 10,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "13 °C",
+   "hum": "63%",
+   "pop": "42%",
+   "amt": "1.1 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 16,
+   "lo": 10,
+   "cond": "Overcast.",
+   "feels": "15 °C",
+   "hum": "62%",
+   "pop": "20%",
+   "amt": "0.2 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 16,
+   "lo": 9,
+   "cond": "Sprinkles late. Overcast.",
+   "feels": "16 °C",
+   "hum": "63%",
+   "pop": "39%",
+   "amt": "0.1 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 18,
+   "lo": 13,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "18 °C",
+   "hum": "79%",
+   "pop": "45%",
+   "amt": "0.8 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 18,
+   "lo": 13,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "18 °C",
+   "hum": "85%",
+   "pop": "47%",
+   "amt": "1.4 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 18,
+   "lo": 14,
+   "cond": "Sprinkles late. Overcast.",
+   "feels": "18 °C",
+   "hum": "72%",
+   "pop": "42%",
+   "amt": "0.1 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 18,
+   "lo": 14,
+   "cond": "Overcast.",
+   "feels": "18 °C",
+   "hum": "69%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 18,
+   "lo": 14,
+   "cond": "Overcast.",
+   "feels": "18 °C",
+   "hum": "60%",
+   "pop": "40%",
+   "amt": "0.1 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 19,
+   "lo": 14,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "18 °C",
+   "hum": "69%",
+   "pop": "44%",
+   "amt": "0.6 mm"
+  }
+ ],
+ "会安/岘港": [
+  {
+   "md": "12/14",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Passing showers. Increasing cloudiness.",
+   "feels": "34 °C",
+   "hum": "73%",
+   "pop": "57%",
+   "amt": "2.1 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Mostly sunny.",
+   "feels": "32 °C",
+   "hum": "73%",
+   "pop": "49%",
+   "amt": "0.1 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 30,
+   "lo": 23,
+   "cond": "Showers late. Scattered clouds.",
+   "feels": "32 °C",
+   "hum": "69%",
+   "pop": "22%",
+   "amt": "0.3 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Showers late. Mostly sunny.",
+   "feels": "31 °C",
+   "hum": "71%",
+   "pop": "24%",
+   "amt": "0.3 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Showers late. Partly cloudy.",
+   "feels": "31 °C",
+   "hum": "73%",
+   "pop": "40%",
+   "amt": "1.7 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Passing showers. Afternoon clouds.",
+   "feels": "30 °C",
+   "hum": "74%",
+   "pop": "45%",
+   "amt": "2.5 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Heavy rain. Overcast.",
+   "feels": "23 °C",
+   "hum": "78%",
+   "pop": "77%",
+   "amt": "22.2 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 22,
+   "lo": 19,
+   "cond": "Rain. Overcast.",
+   "feels": "23 °C",
+   "hum": "75%",
+   "pop": "65%",
+   "amt": "10.5 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 22,
+   "lo": 20,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "22 °C",
+   "hum": "80%",
+   "pop": "52%",
+   "amt": "1.1 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Showers early. Scattered clouds.",
+   "feels": "26 °C",
+   "hum": "80%",
+   "pop": "47%",
+   "amt": "0.6 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Sprinkles early. Mostly sunny.",
+   "feels": "26 °C",
+   "hum": "84%",
+   "pop": "39%",
+   "amt": "0.1 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 25,
+   "lo": 21,
+   "cond": "A few tstorms. Scattered clouds.",
+   "feels": "26 °C",
+   "hum": "83%",
+   "pop": "44%",
+   "amt": "2.6 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Isolated tstorms. Cloudy.",
+   "feels": "26 °C",
+   "hum": "84%",
+   "pop": "54%",
+   "amt": "2.2 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Isolated tstorms. Overcast.",
+   "feels": "26 °C",
+   "hum": "86%",
+   "pop": "81%",
+   "amt": "18.4 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 25,
+   "lo": 21,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "26 °C",
+   "hum": "85%",
+   "pop": "52%",
+   "amt": "2.2 mm"
+  }
+ ],
+ "胡志明": [
+  {
+   "md": "12/14",
+   "hi": 35,
+   "lo": 26,
+   "cond": "Showers early. Cloudy.",
+   "feels": "39 °C",
+   "hum": "60%",
+   "pop": "15%",
+   "amt": "0.4 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 35,
+   "lo": 25,
+   "cond": "High level clouds.",
+   "feels": "41 °C",
+   "hum": "56%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 34,
+   "lo": 25,
+   "cond": "High level clouds.",
+   "feels": "39 °C",
+   "hum": "53%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 35,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "40 °C",
+   "hum": "56%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 35,
+   "lo": 25,
+   "cond": "Cloudy.",
+   "feels": "40 °C",
+   "hum": "55%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 35,
+   "lo": 25,
+   "cond": "Increasing cloudiness.",
+   "feels": "39 °C",
+   "hum": "60%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 36,
+   "lo": 25,
+   "cond": "High level clouds.",
+   "feels": "40 °C",
+   "hum": "58%",
+   "pop": "2%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 36,
+   "lo": 24,
+   "cond": "Overcast.",
+   "feels": "40 °C",
+   "hum": "54%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 33,
+   "lo": 26,
+   "cond": "Cloudy.",
+   "feels": "34 °C",
+   "hum": "50%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 33,
+   "lo": 26,
+   "cond": "Afternoon clouds.",
+   "feels": "33 °C",
+   "hum": "41%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 33,
+   "lo": 26,
+   "cond": "Broken clouds.",
+   "feels": "33 °C",
+   "hum": "41%",
+   "pop": "5%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 33,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "35 °C",
+   "hum": "49%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 33,
+   "lo": 26,
+   "cond": "Overcast.",
+   "feels": "38 °C",
+   "hum": "58%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 33,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "35 °C",
+   "hum": "50%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 33,
+   "lo": 26,
+   "cond": "Decreasing cloudiness.",
+   "feels": "34 °C",
+   "hum": "43%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  }
+ ],
+ "美奈": [
+  {
+   "md": "12/14",
+   "hi": 32,
+   "lo": 25,
+   "cond": "Mostly cloudy.",
+   "feels": "37 °C",
+   "hum": "64%",
+   "pop": "2%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 33,
+   "lo": 24,
+   "cond": "Overcast.",
+   "feels": "36 °C",
+   "hum": "59%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 33,
+   "lo": 22,
+   "cond": "High level clouds.",
+   "feels": "36 °C",
+   "hum": "62%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 32,
+   "lo": 21,
+   "cond": "High level clouds.",
+   "feels": "36 °C",
+   "hum": "63%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 32,
+   "lo": 23,
+   "cond": "Breaks of sun late.",
+   "feels": "36 °C",
+   "hum": "65%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 33,
+   "lo": 22,
+   "cond": "High level clouds.",
+   "feels": "37 °C",
+   "hum": "64%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 33,
+   "lo": 22,
+   "cond": "High level clouds.",
+   "feels": "37 °C",
+   "hum": "58%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 34,
+   "lo": 22,
+   "cond": "High level clouds.",
+   "feels": "37 °C",
+   "hum": "56%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Partly cloudy.",
+   "feels": "32 °C",
+   "hum": "58%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Sunny.",
+   "feels": "31 °C",
+   "hum": "53%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Morning clouds.",
+   "feels": "31 °C",
+   "hum": "53%",
+   "pop": "4%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 30,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "31 °C",
+   "hum": "54%",
+   "pop": "5%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 30,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "32 °C",
+   "hum": "63%",
+   "pop": "5%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 30,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "32 °C",
+   "hum": "61%",
+   "pop": "5%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Morning clouds.",
+   "feels": "31 °C",
+   "hum": "55%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  }
+ ],
+ "富国岛": [
+  {
+   "md": "12/14",
+   "hi": 34,
+   "lo": 25,
+   "cond": "Showers early. High level clouds.",
+   "feels": "40 °C",
+   "hum": "62%",
+   "pop": "42%",
+   "amt": "0.7 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 34,
+   "lo": 25,
+   "cond": "Overcast.",
+   "feels": "38 °C",
+   "hum": "55%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 34,
+   "lo": 24,
+   "cond": "Mostly cloudy.",
+   "feels": "38 °C",
+   "hum": "54%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 34,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "38 °C",
+   "hum": "56%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 34,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "39 °C",
+   "hum": "56%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 34,
+   "lo": 24,
+   "cond": "Increasing cloudiness.",
+   "feels": "40 °C",
+   "hum": "54%",
+   "pop": "0%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 34,
+   "lo": 24,
+   "cond": "Increasing cloudiness.",
+   "feels": "39 °C",
+   "hum": "58%",
+   "pop": "3%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 34,
+   "lo": 24,
+   "cond": "High level clouds.",
+   "feels": "39 °C",
+   "hum": "54%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 31,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "34 °C",
+   "hum": "54%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 31,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "33 °C",
+   "hum": "47%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 32,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "33 °C",
+   "hum": "47%",
+   "pop": "4%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 32,
+   "lo": 26,
+   "cond": "Overcast.",
+   "feels": "35 °C",
+   "hum": "54%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 32,
+   "lo": 26,
+   "cond": "High level clouds.",
+   "feels": "37 °C",
+   "hum": "63%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 32,
+   "lo": 26,
+   "cond": "Light rain. Cloudy.",
+   "feels": "38 °C",
+   "hum": "66%",
+   "pop": "44%",
+   "amt": "2.0 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 32,
+   "lo": 26,
+   "cond": "Partly cloudy.",
+   "feels": "33 °C",
+   "hum": "46%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  }
+ ],
+ "芽庄": [
+  {
+   "md": "12/14",
+   "hi": 30,
+   "lo": 24,
+   "cond": "Passing showers. Morning clouds.",
+   "feels": "33 °C",
+   "hum": "76%",
+   "pop": "48%",
+   "amt": "1.2 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 30,
+   "lo": 23,
+   "cond": "Passing showers. Overcast.",
+   "feels": "33 °C",
+   "hum": "73%",
+   "pop": "62%",
+   "amt": "3.0 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 30,
+   "lo": 23,
+   "cond": "Passing showers. Overcast.",
+   "feels": "32 °C",
+   "hum": "74%",
+   "pop": "54%",
+   "amt": "3.1 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Passing showers. Cloudy.",
+   "feels": "33 °C",
+   "hum": "79%",
+   "pop": "55%",
+   "amt": "3.5 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 29,
+   "lo": 24,
+   "cond": "Passing showers. Mostly cloudy.",
+   "feels": "33 °C",
+   "hum": "76%",
+   "pop": "53%",
+   "amt": "6.1 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Passing showers. Partly cloudy.",
+   "feels": "32 °C",
+   "hum": "79%",
+   "pop": "21%",
+   "amt": "2.5 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Isolated tstorms. Cloudy.",
+   "feels": "32 °C",
+   "hum": "74%",
+   "pop": "24%",
+   "amt": "1.7 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Isolated tstorms. Breaks of sun late.",
+   "feels": "30 °C",
+   "hum": "76%",
+   "pop": "57%",
+   "amt": "3.7 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 27,
+   "lo": 23,
+   "cond": "Isolated tstorms. Partly cloudy.",
+   "feels": "29 °C",
+   "hum": "75%",
+   "pop": "49%",
+   "amt": "0.7 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 28,
+   "lo": 23,
+   "cond": "Passing showers. Scattered clouds.",
+   "feels": "31 °C",
+   "hum": "73%",
+   "pop": "46%",
+   "amt": "1.1 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 28,
+   "lo": 23,
+   "cond": "Tstorms early. Scattered clouds.",
+   "feels": "31 °C",
+   "hum": "73%",
+   "pop": "46%",
+   "amt": "0.7 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 28,
+   "lo": 23,
+   "cond": "Sprinkles early. Morning clouds.",
+   "feels": "31 °C",
+   "hum": "72%",
+   "pop": "42%",
+   "amt": "0.2 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 28,
+   "lo": 23,
+   "cond": "High level clouds.",
+   "feels": "32 °C",
+   "hum": "75%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 28,
+   "lo": 23,
+   "cond": "High level clouds.",
+   "feels": "32 °C",
+   "hum": "74%",
+   "pop": "6%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 29,
+   "lo": 23,
+   "cond": "A few tstorms. Scattered clouds.",
+   "feels": "32 °C",
+   "hum": "74%",
+   "pop": "58%",
+   "amt": "2.1 mm"
+  }
+ ],
+ "顺化": [
+  {
+   "md": "12/14",
+   "hi": 29,
+   "lo": 23,
+   "cond": "Passing showers. Broken clouds.",
+   "feels": "33 °C",
+   "hum": "79%",
+   "pop": "62%",
+   "amt": "1.4 mm"
+  },
+  {
+   "md": "12/15",
+   "hi": 30,
+   "lo": 22,
+   "cond": "Sunny.",
+   "feels": "32 °C",
+   "hum": "75%",
+   "pop": "14%",
+   "amt": "0.0 mm"
+  },
+  {
+   "md": "12/16",
+   "hi": 29,
+   "lo": 21,
+   "cond": "Showers late. Scattered clouds.",
+   "feels": "31 °C",
+   "hum": "77%",
+   "pop": "54%",
+   "amt": "1.0 mm"
+  },
+  {
+   "md": "12/17",
+   "hi": 28,
+   "lo": 22,
+   "cond": "Passing showers. Broken clouds.",
+   "feels": "30 °C",
+   "hum": "77%",
+   "pop": "51%",
+   "amt": "2.6 mm"
+  },
+  {
+   "md": "12/18",
+   "hi": 28,
+   "lo": 22,
+   "cond": "Passing showers. Cloudy.",
+   "feels": "28 °C",
+   "hum": "81%",
+   "pop": "52%",
+   "amt": "6.2 mm"
+  },
+  {
+   "md": "12/19",
+   "hi": 27,
+   "lo": 22,
+   "cond": "Passing showers. Broken clouds.",
+   "feels": "27 °C",
+   "hum": "84%",
+   "pop": "53%",
+   "amt": "6.9 mm"
+  },
+  {
+   "md": "12/20",
+   "hi": 24,
+   "lo": 20,
+   "cond": "Rain. Overcast.",
+   "feels": "21 °C",
+   "hum": "86%",
+   "pop": "74%",
+   "amt": "19.4 mm"
+  },
+  {
+   "md": "12/21",
+   "hi": 21,
+   "lo": 16,
+   "cond": "Light rain. Overcast.",
+   "feels": "18 °C",
+   "hum": "84%",
+   "pop": "51%",
+   "amt": "4.9 mm"
+  },
+  {
+   "md": "12/22",
+   "hi": 17,
+   "lo": 14,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "16 °C",
+   "hum": "90%",
+   "pop": "48%",
+   "amt": "1.2 mm"
+  },
+  {
+   "md": "12/23",
+   "hi": 19,
+   "lo": 16,
+   "cond": "Light rain. Overcast.",
+   "feels": "19 °C",
+   "hum": "94%",
+   "pop": "59%",
+   "amt": "4.4 mm"
+  },
+  {
+   "md": "12/24",
+   "hi": 19,
+   "lo": 17,
+   "cond": "Isolated tstorms. Mostly cloudy.",
+   "feels": "19 °C",
+   "hum": "87%",
+   "pop": "51%",
+   "amt": "1.5 mm"
+  },
+  {
+   "md": "12/25",
+   "hi": 20,
+   "lo": 17,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "20 °C",
+   "hum": "94%",
+   "pop": "52%",
+   "amt": "1.3 mm"
+  },
+  {
+   "md": "12/26",
+   "hi": 20,
+   "lo": 17,
+   "cond": "Isolated tstorms. Overcast.",
+   "feels": "20 °C",
+   "hum": "88%",
+   "pop": "47%",
+   "amt": "0.7 mm"
+  },
+  {
+   "md": "12/27",
+   "hi": 20,
+   "lo": 17,
+   "cond": "Heavy rain. Overcast.",
+   "feels": "20 °C",
+   "hum": "96%",
+   "pop": "90%",
+   "amt": "32.6 mm"
+  },
+  {
+   "md": "12/28",
+   "hi": 20,
+   "lo": 17,
+   "cond": "Sprinkles. Overcast.",
+   "feels": "20 °C",
+   "hum": "94%",
+   "pop": "47%",
+   "amt": "1.9 mm"
+  }
+ ]
+}
